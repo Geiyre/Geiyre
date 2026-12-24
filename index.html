@@ -2,17 +2,33 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Geiyre.com coming soon</title>
-<meta name="claude:search" content="Coming soon page for Geiyre.com, the website of engineer Geiyre. Shows the year 2027 built from pipes that fill with water and gas in a looping animation, on navy. In English, Norwegian and Somali, chosen with flag buttons. Under construction, launch page, placeholder.">
-<meta name="description" content="A new website for Geiyre is coming soon.">
+<title>Geiyre</title>
+<meta name="claude:search" content="Personal website of Geiyre, process and gas technology engineer and project manager for water and wastewater in Norway. In English, Norwegian and Somali, switched with flag buttons at the top. Visitors read about his field, projects and way of working. Three pages: home, projects and contact. Navy, with a fixed column for name and menu on the left, scrolling content on the right and a process flow diagram for gas and water. Portfolio, CV site, nettside.">
+<meta name="description" content="Geiyre – process and gas technology engineer, project manager for water and wastewater, Norway.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-14 -14 128 128'%3E%3Crect x='-14' y='-14' width='128' height='128' rx='26' fill='%230b1c44'/%3E%3Cpath d='M78.3 26.2A37 37 0 1 0 87 50' fill='none' stroke='%23ffffff' stroke-width='19'/%3E%3Cpath d='M52 40.5H96.5V59.5H52Z' fill='%235aa9ff'/%3E%3Cpath d='M45 34H55V66H45Z' fill='%235aa9ff'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-14 -14 128 128'%3E%3Crect x='-14' y='-14' width='128' height='128' rx='26' fill='%230b1c44'/%3E%3Cpath d='M78.3 26.2A37 37 0 1 0 87 50' fill='none' stroke='%23ffffff' stroke-width='19'/%3E%3Cpath d='M52 40.5H96.5V59.5H52Z' fill='%235aa9ff'/%3E%3Cpath d='M45 34H55V66H45Z' fill='%235aa9ff'/%3E%3C/svg%3E">
 <style>
-:root{color-scheme:dark;--logo:#5aa9ff}*{box-sizing:border-box;min-width:0}html{background:#0a1838}
-body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding:20px max(5vw,18px);background:radial-gradient(60vw 46vw at 88% 4%,#2f62d966,transparent 70%),radial-gradient(56vw 50vw at -6% 62%,#1b8fd04d,transparent 70%),radial-gradient(44vw 40vw at 76% 104%,#5a48d055,transparent 70%),linear-gradient(160deg,#14295f,#0a1838 45%,#060e24);background-attachment:fixed;color:#c5d0e8;font:17px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
-header,footer,main{width:100%;max-width:1240px;margin-inline:auto}h1,p{margin:0}
-header{display:flex;justify-content:space-between;align-items:center;gap:16px}.logo svg{height:46px;display:block;color:#fff}
+/* Navy throughout. Fixed identity column on the left, content scrolls on the right. Yellow = gas, blue = water. */
+:root{color-scheme:dark;--bg:#0a1838;--ink:#c5d0e8;--hi:#fff;--rule:#24376b;--water:#5aa9ff;--gas:#ffc928;--logo:#5aa9ff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:40px;scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;min-height:100vh;background:radial-gradient(60vw 46vw at 88% 4%,#2f62d966,transparent 70%),radial-gradient(56vw 50vw at -6% 62%,#1b8fd04d,transparent 70%),radial-gradient(44vw 40vw at 76% 104%,#5a48d055,transparent 70%),linear-gradient(160deg,#14295f,#0a1838 45%,#060e24);background-attachment:fixed;color:var(--ink);font:17px/1.6 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2,h3{color:var(--hi);font-weight:700;letter-spacing:-.01em;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(40px,4.4vw,52px)}h2{font-size:32px;margin-bottom:22px}h3{font-size:20px;line-height:1.25}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--gas);outline-offset:3px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}.tags li{padding:4px 13px;border-radius:6px;background:#5aa9ff24;color:#a9d2ff;font-size:14px;font-weight:600}
+@keyframes f{to{stroke-dashoffset:-54}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.wrap{max-width:1240px;margin:auto;padding-inline:max(5vw,18px);display:grid}
+aside{display:flex;flex-direction:column;padding-block:20px 8px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:44px}
+.logo{color:#fff;line-height:0;padding-block:4px}.logo svg{height:46px;display:block}
 .lg{position:relative;z-index:20}#lgb,#lang button{display:flex;align-items:center;gap:12px;min-height:46px;font:700 16px Archivo,Arial,sans-serif;color:#fff;cursor:pointer}
 #lgb{padding:0 16px;border-radius:14px;background:linear-gradient(135deg,#ffffff2e,#ffffff0f 55%,#ffffff1c);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);border:1px solid #ffffff5c;box-shadow:inset 0 1px 0 #ffffff66,inset 0 -10px 22px #ffffff0d,0 14px 34px #02081c80}#lgb::after{content:"";border:5px solid transparent;border-top-color:currentColor;margin-top:5px}#lgb[aria-expanded=true]::after{transform:rotate(180deg);margin:-5px 0 0}
 .lg svg{width:30px;height:20px;border-radius:3px;display:block;flex:none}
@@ -23,38 +39,162 @@ header{display:flex;justify-content:space-between;align-items:center;gap:16px}.l
 #lang [aria-pressed=true]::after{content:"";width:7px;height:13px;border:solid #ffc928;border-width:0 3px 3px 0;transform:rotate(45deg);margin:-4px 4px 0 auto}
 #lgb:focus-visible,#lang button:focus-visible{outline:3px solid #ffc928;outline-offset:2px}
 
-main{flex:1;display:grid;align-content:center;align-items:center;gap:28px 56px;padding-block:32px}@media(min-width:860px){main{grid-template-columns:1fr 1.35fr}}
-h1{color:#fff;font-size:clamp(44px,6vw,72px);line-height:1.02;font-weight:700;letter-spacing:-.02em;text-wrap:balance}
-.sub{margin-top:16px;font-size:19px;max-width:40ch}.who{margin-top:22px;color:#fff;font-weight:600}
-#contact{width:100%;max-width:1240px;margin:0 auto 56px;padding-top:40px;border-top:1px solid #24376b}h2{margin:0;color:#fff;font-size:32px;line-height:1.1}
-footer{display:flex;flex-wrap:wrap;gap:4px 24px;justify-content:space-between;padding-top:16px;border-top:1px solid #24376b;font-size:15px}footer a{color:#fff}
-.pic{width:100%;display:block}.pic text{font:600 27px Archivo,Arial,sans-serif;fill:#fff;text-anchor:middle}.pic .i{font-size:22px}
-.spin{animation:s 2.4s linear infinite}@keyframes s{to{transform:rotate(360deg)}}
-#yr{max-width:760px;margin-inline:auto}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.role{color:#fff;font-size:21px;line-height:1.35;font-weight:600;margin-top:12px}.lead{margin-top:14px;max-width:44ch}
+nav{display:flex;flex-wrap:wrap;gap:0 20px;margin-top:24px}nav a{padding-block:10px;font-weight:600;font-size:16px;text-decoration:none}nav a:hover,nav a[aria-current]{color:#fff}
+@media(max-width:959px){aside{padding-bottom:0}.bar{margin-bottom:12px}nav{order:1;margin:0 0 28px;border-bottom:1px solid var(--rule);gap:0 26px}nav a{border-bottom:3px solid transparent;margin-bottom:-1px}nav a[aria-current]{border-color:var(--water)}aside h1,aside .role,aside .lead{order:2}
+[data-page=projects] aside :is(h1,.role,.lead),[data-page=contact] aside :is(h1,.role,.lead){display:none}[data-page=projects] main,[data-page=contact] main{padding-top:0}}
+@media(min-width:960px){main{min-height:100vh;display:flex;flex-direction:column}footer{margin-top:auto}
+.wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:80px}
+aside{position:sticky;top:0;height:100vh;padding-block:48px;overflow-y:auto}
+nav{flex-direction:column;margin-top:40px;position:relative}
+nav::before{content:"";position:absolute;left:6px;top:20px;bottom:20px;width:6px;border-radius:3px;background:#1d3468}
+nav a{position:relative;padding-left:36px}nav a::before{content:"";position:absolute;left:0;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:#0a1838;border:3px solid #3f5a9a}
+nav a[aria-current]::before{background:var(--water);border-color:#fff}}
 </style>
-</head>
-<body>
-<header><div class="logo"><svg viewBox="0 0 373 104" role="img" aria-label="Geiyre"><path d="M65.7 23.1A31 31 0 1 0 73 43" fill="none" stroke="currentColor" stroke-width="16"/><path d="M44 35H81V51H44Z" fill="var(--logo,#5aa9ff)"/><path d="M38 29H47V57H38Z" fill="var(--logo,#5aa9ff)"/><path d="M123.8 81.3Q113.4 81.3 105.9 78.1Q98.4 74.9 94.4 68.4Q90.4 61.8 90.4 51.6Q90.4 41.5 94.4 34.9Q98.3 28.3 105.7 25.1Q113 21.9 123.2 21.9Q133.5 21.9 140.6 25Q147.8 28.2 151.4 34.6Q155.1 41.1 155.1 50.9V55.2H108.3Q108.5 60 110.3 63.1Q112 66.3 115.5 67.8Q118.9 69.3 123.9 69.3Q126.6 69.3 129 68.7Q131.5 68.1 133.4 66.9Q135.3 65.7 136.4 64Q137.5 62.2 137.6 60H155Q155 65 152.8 68.9Q150.6 72.9 146.4 75.7Q142.3 78.4 136.6 79.9Q130.8 81.3 123.8 81.3ZM108.4 45.2H137Q137 42.4 136 40.3Q135.1 38.1 133.3 36.7Q131.5 35.3 129 34.6Q126.6 33.9 123.6 33.9Q119.1 33.9 115.8 35.2Q112.6 36.5 110.7 39Q108.9 41.6 108.4 45.2ZM165.6 15V1.9H182.9V15ZM165.6 80V23.1H182.9V80ZM204.7 101.3Q201 101.3 198.2 100.7Q195.4 100.2 193.8 99.6V88.7H201.5Q205.2 88.7 207.7 87.5Q210.1 86.4 211.6 84.4Q213.1 82.4 214.1 80L189.2 23.1H207.9L218 49.2Q218.8 51 219.7 53.7Q220.6 56.5 221.6 59.3Q222.6 62.1 223.2 64.3H224Q224.3 63.2 224.9 61.3Q225.4 59.4 226.2 57.2Q226.9 55 227.6 52.9Q228.4 50.8 228.9 49.2L237.9 23.1H255.7L234.1 76.2Q231.9 81.6 229.4 86.2Q226.9 90.8 223.6 94.2Q220.3 97.6 215.7 99.4Q211.1 101.3 204.7 101.3ZM261.9 80V23.1H276.1L277.4 32.4H278.2Q279.5 29.3 281.7 26.9Q283.8 24.5 286.8 23.2Q289.8 21.8 293.5 21.8Q295.5 21.8 297.2 22.1Q299 22.5 300.2 23V37.7H293.3Q289.6 37.7 287 38.8Q284.3 39.9 282.6 41.9Q280.9 43.9 280.1 46.7Q279.3 49.5 279.3 52.8V80ZM338 81.3Q327.6 81.3 320.1 78.1Q312.6 74.9 308.7 68.4Q304.7 61.8 304.7 51.6Q304.7 41.5 308.6 34.9Q312.5 28.3 319.9 25.1Q327.2 21.9 337.4 21.9Q347.7 21.9 354.8 25Q362 28.2 365.7 34.6Q369.4 41.1 369.4 50.9V55.2H322.5Q322.7 60 324.5 63.1Q326.2 66.3 329.7 67.8Q333.1 69.3 338.2 69.3Q340.8 69.3 343.3 68.7Q345.7 68.1 347.6 66.9Q349.5 65.7 350.6 64Q351.8 62.2 351.9 60H369.2Q369.2 65 367 68.9Q364.8 72.9 360.7 75.7Q356.5 78.4 350.8 79.9Q345.1 81.3 338 81.3ZM322.6 45.2H351.2Q351.2 42.4 350.3 40.3Q349.3 38.1 347.5 36.7Q345.7 35.3 343.3 34.6Q340.8 33.9 337.9 33.9Q333.3 33.9 330 35.2Q326.8 36.5 325 39Q323.1 41.6 322.6 45.2Z" fill="currentColor"/></svg></div><div class="lg"><button id="lgb" type="button" aria-expanded="false" aria-controls="lang" aria-label="Language: English"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l30 20M60 40L30 20" stroke="#c8102e" stroke-width="3" transform="translate(-.8 1.200)"/><path d="M60 0L30 20M0 40l30-20" stroke="#c8102e" stroke-width="3" transform="translate(-.8 -1.200)"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="8"/></svg>English</button><div id="lang" hidden role="group" aria-label="Language"><button id="l-en" type="button" lang="en" aria-pressed="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l30 20M60 40L30 20" stroke="#c8102e" stroke-width="3" transform="translate(-.8 1.200)"/><path d="M60 0L30 20M0 40l30-20" stroke="#c8102e" stroke-width="3" transform="translate(-.8 -1.200)"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="8"/></svg>English</button><button id="l-no" type="button" lang="no" aria-pressed="false"><svg viewBox="0 0 22 16" aria-hidden="true"><path fill="#ba0c2f" d="M0 0h22v16H0z"/><path d="M8 0v16M0 8h22" stroke="#fff" stroke-width="4"/><path d="M8 0v16M0 8h22" stroke="#00205b" stroke-width="2"/></svg>Norsk</button><button id="l-so" type="button" lang="so" aria-pressed="false"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#4189dd" d="M0 0h60v40H0z"/><path fill="#fff" d="M30 9l2.470 7.600h7.990l-6.460 4.700 2.470 7.600L30 24.200l-6.470 4.700 2.470-7.600-6.460-4.700h7.990z"/></svg>Soomaali</button></div></div></header>
-<main><div><h1 data-no="Kommer snart 2027" data-so="Dhowaan 2027">Coming soon 2027</h1>
-<p class="sub" data-no="Vi jobber med den nye nettsiden. Den er ikke publisert ennå." data-so="Waxaan ka shaqaynaynaa bogga cusub. Weli lama daabicin.">We are working on the new website. It is not published yet.</p>
-<p class="who" data-no="Geiyre, ingeniør i prosess- og gassteknologi" data-so="Geiyre, injineer ku takhasusay teknoolojiyadda hab-socodka warshadaha iyo gaaska">Geiyre, process and gas technology engineer</p></div>
-<svg class="pic" id="yr" viewBox="-10 20 920 540" role="img" aria-label="2027" fill="none" stroke-linejoin="round">
-<g><path d="M0 480H350" stroke="#4a66ad" stroke-width="32"/><path d="M195 480V370" stroke="#4a66ad" stroke-width="32"/><path d="M340 480V370" stroke="#4a66ad" stroke-width="32"/><path d="M205 370H45C45 270 195 225 195 145A75 75 0 0 0 45 145" stroke="#4a66ad" stroke-width="46"/><path d="M340 370A75 75 0 0 1 265 295V145A75 75 0 0 1 415 145V295A75 75 0 0 1 340 370" stroke="#4a66ad" stroke-width="46"/><path d="M900 480H625" stroke="#4a66ad" stroke-width="32"/><path d="M755 480V370" stroke="#4a66ad" stroke-width="32"/><path d="M635 480V370" stroke="#4a66ad" stroke-width="32"/><path d="M755 370L855 70H705" stroke="#4a66ad" stroke-width="46"/><path d="M645 370H485C485 270 635 225 635 145A75 75 0 0 0 485 145" stroke="#4a66ad" stroke-width="46"/><path d="M0 480H350" stroke="#081330" stroke-width="24"/><path d="M195 480V370" stroke="#081330" stroke-width="24"/><path d="M340 480V370" stroke="#081330" stroke-width="24"/><path d="M205 370H45C45 270 195 225 195 145A75 75 0 0 0 45 145" stroke="#081330" stroke-width="38"/><path d="M340 370A75 75 0 0 1 265 295V145A75 75 0 0 1 415 145V295A75 75 0 0 1 340 370" stroke="#081330" stroke-width="38"/><path d="M900 480H625" stroke="#081330" stroke-width="24"/><path d="M755 480V370" stroke="#081330" stroke-width="24"/><path d="M635 480V370" stroke="#081330" stroke-width="24"/><path d="M755 370L855 70H705" stroke="#081330" stroke-width="38"/><path d="M645 370H485C485 270 635 225 635 145A75 75 0 0 0 485 145" stroke="#081330" stroke-width="38"/></g>
-<g><g class="liq" data-a="0" data-b="0.17"><path d="M0 480H350" stroke="#4fb0ff" stroke-opacity=".22" stroke-width="46"/><path d="M0 480H350" stroke="#4fb0ff" stroke-width="16"/><path class="hi" d="M0 480H350" stroke="#fff" stroke-width="3"/></g><g class="liq" data-a="0.08" data-b="0.12"><path d="M195 480V370" stroke="#4fb0ff" stroke-opacity=".22" stroke-width="46"/><path d="M195 480V370" stroke="#4fb0ff" stroke-width="16"/><path class="hi" d="M195 480V370" stroke="#fff" stroke-width="3"/></g><g class="liq" data-a="0.15" data-b="0.19"><path d="M340 480V370" stroke="#4fb0ff" stroke-opacity=".22" stroke-width="46"/><path d="M340 480V370" stroke="#4fb0ff" stroke-width="16"/><path class="hi" d="M340 480V370" stroke="#fff" stroke-width="3"/></g><g class="liq" data-a="0.12" data-b="0.34"><path d="M205 370H45C45 270 195 225 195 145A75 75 0 0 0 45 145" stroke="#4fb0ff" stroke-opacity=".22" stroke-width="60"/><path d="M205 370H45C45 270 195 225 195 145A75 75 0 0 0 45 145" stroke="#4fb0ff" stroke-width="30"/><path class="hi" d="M205 370H45C45 270 195 225 195 145A75 75 0 0 0 45 145" stroke="#fff" stroke-width="4"/></g><g class="liq" data-a="0.19" data-b="0.42"><path d="M340 370A75 75 0 0 1 265 295V145A75 75 0 0 1 415 145V295A75 75 0 0 1 340 370" stroke="#4fb0ff" stroke-opacity=".22" stroke-width="60"/><path d="M340 370A75 75 0 0 1 265 295V145A75 75 0 0 1 415 145V295A75 75 0 0 1 340 370" stroke="#4fb0ff" stroke-width="30"/><path class="hi" d="M340 370A75 75 0 0 1 265 295V145A75 75 0 0 1 415 145V295A75 75 0 0 1 340 370" stroke="#fff" stroke-width="4"/></g><g class="liq" data-a="0" data-b="0.17"><path d="M900 480H625" stroke="#ffc928" stroke-opacity=".22" stroke-width="46"/><path d="M900 480H625" stroke="#ffc928" stroke-width="16"/><path class="hi" d="M900 480H625" stroke="#fff" stroke-width="3"/></g><g class="liq" data-a="0.07" data-b="0.11"><path d="M755 480V370" stroke="#ffc928" stroke-opacity=".22" stroke-width="46"/><path d="M755 480V370" stroke="#ffc928" stroke-width="16"/><path class="hi" d="M755 480V370" stroke="#fff" stroke-width="3"/></g><g class="liq" data-a="0.15" data-b="0.19"><path d="M635 480V370" stroke="#ffc928" stroke-opacity=".22" stroke-width="46"/><path d="M635 480V370" stroke="#ffc928" stroke-width="16"/><path class="hi" d="M635 480V370" stroke="#fff" stroke-width="3"/></g><g class="liq" data-a="0.11" data-b="0.32"><path d="M755 370L855 70H705" stroke="#ffc928" stroke-opacity=".22" stroke-width="60"/><path d="M755 370L855 70H705" stroke="#ffc928" stroke-width="30"/><path class="hi" d="M755 370L855 70H705" stroke="#fff" stroke-width="4"/></g><g class="liq" data-a="0.19" data-b="0.42"><path d="M645 370H485C485 270 635 225 635 145A75 75 0 0 0 485 145" stroke="#ffc928" stroke-opacity=".22" stroke-width="60"/><path d="M645 370H485C485 270 635 225 635 145A75 75 0 0 0 485 145" stroke="#ffc928" stroke-width="30"/><path class="hi" d="M645 370H485C485 270 635 225 635 145A75 75 0 0 0 485 145" stroke="#fff" stroke-width="4"/></g></g>
-<path d="M18 137h54v16h-54z" fill="#dfe5f2" stroke="none"/><path d="M458 137h54v16h-54z" fill="#dfe5f2" stroke="none"/><path d="M697 43h16v54h-16z" fill="#dfe5f2" stroke="none"/>
-<g transform="translate(195 425)"><circle r="24" fill="#14295a" stroke="#dfe5f2" stroke-width="4"/><path class="vlv" d="M0-15V15" stroke="#dfe5f2" stroke-width="7"/></g><g transform="translate(340 425)"><circle r="24" fill="#14295a" stroke="#dfe5f2" stroke-width="4"/><path class="vlv" d="M0-15V15" stroke="#dfe5f2" stroke-width="7"/></g><g transform="translate(635 425)"><circle r="24" fill="#14295a" stroke="#dfe5f2" stroke-width="4"/><path class="vlv" d="M0-15V15" stroke="#dfe5f2" stroke-width="7"/></g><g transform="translate(755 425)"><circle r="24" fill="#14295a" stroke="#dfe5f2" stroke-width="4"/><path class="vlv" d="M0-15V15" stroke="#dfe5f2" stroke-width="7"/></g>
-<g fill="#14295a" stroke="#dfe5f2" stroke-width="5"><circle cx="70" cy="480" r="38"/><g class="spin" style="transform-origin:70px 480px"><path d="M53 452L104 480L53 508Z"/></g><circle cx="830" cy="480" r="38"/><g class="spin" style="transform-origin:830px 480px"><path d="M830 446V514M800 463L860 497M860 463L800 497"/></g></g>
-<g id="sp"></g>
-</svg></main>
+<div class="wrap">
+<aside id="top"><div class="bar"><a class="logo" href="#home"><svg viewBox="0 0 373 104" role="img" aria-label="Geiyre"><path d="M65.7 23.1A31 31 0 1 0 73 43" fill="none" stroke="currentColor" stroke-width="16"/><path d="M44 35H81V51H44Z" fill="var(--logo,#5aa9ff)"/><path d="M38 29H47V57H38Z" fill="var(--logo,#5aa9ff)"/><path d="M123.8 81.3Q113.4 81.3 105.9 78.1Q98.4 74.9 94.4 68.4Q90.4 61.8 90.4 51.6Q90.4 41.5 94.4 34.9Q98.3 28.3 105.7 25.1Q113 21.9 123.2 21.9Q133.5 21.9 140.6 25Q147.8 28.2 151.4 34.6Q155.1 41.1 155.1 50.9V55.2H108.3Q108.5 60 110.3 63.1Q112 66.3 115.5 67.8Q118.9 69.3 123.9 69.3Q126.6 69.3 129 68.7Q131.5 68.1 133.4 66.9Q135.3 65.7 136.4 64Q137.5 62.2 137.6 60H155Q155 65 152.8 68.9Q150.6 72.9 146.4 75.7Q142.3 78.4 136.6 79.9Q130.8 81.3 123.8 81.3ZM108.4 45.2H137Q137 42.4 136 40.3Q135.1 38.1 133.3 36.7Q131.5 35.3 129 34.6Q126.6 33.9 123.6 33.9Q119.1 33.9 115.8 35.2Q112.6 36.5 110.7 39Q108.9 41.6 108.4 45.2ZM165.6 15V1.9H182.9V15ZM165.6 80V23.1H182.9V80ZM204.7 101.3Q201 101.3 198.2 100.7Q195.4 100.2 193.8 99.6V88.7H201.5Q205.2 88.7 207.7 87.5Q210.1 86.4 211.6 84.4Q213.1 82.4 214.1 80L189.2 23.1H207.9L218 49.2Q218.8 51 219.7 53.7Q220.6 56.5 221.6 59.3Q222.6 62.1 223.2 64.3H224Q224.3 63.2 224.9 61.3Q225.4 59.4 226.2 57.2Q226.9 55 227.6 52.9Q228.4 50.8 228.9 49.2L237.9 23.1H255.7L234.1 76.2Q231.9 81.6 229.4 86.2Q226.9 90.8 223.6 94.2Q220.3 97.6 215.7 99.4Q211.1 101.3 204.7 101.3ZM261.9 80V23.1H276.1L277.4 32.4H278.2Q279.5 29.3 281.7 26.9Q283.8 24.5 286.8 23.2Q289.8 21.8 293.5 21.8Q295.5 21.8 297.2 22.1Q299 22.5 300.2 23V37.7H293.3Q289.6 37.7 287 38.8Q284.3 39.9 282.6 41.9Q280.9 43.9 280.1 46.7Q279.3 49.5 279.3 52.8V80ZM338 81.3Q327.6 81.3 320.1 78.1Q312.6 74.9 308.7 68.4Q304.7 61.8 304.7 51.6Q304.7 41.5 308.6 34.9Q312.5 28.3 319.9 25.1Q327.2 21.9 337.4 21.9Q347.7 21.9 354.8 25Q362 28.2 365.7 34.6Q369.4 41.1 369.4 50.9V55.2H322.5Q322.7 60 324.5 63.1Q326.2 66.3 329.7 67.8Q333.1 69.3 338.2 69.3Q340.8 69.3 343.3 68.7Q345.7 68.1 347.6 66.9Q349.5 65.7 350.6 64Q351.8 62.2 351.9 60H369.2Q369.2 65 367 68.9Q364.8 72.9 360.7 75.7Q356.5 78.4 350.8 79.9Q345.1 81.3 338 81.3ZM322.6 45.2H351.2Q351.2 42.4 350.3 40.3Q349.3 38.1 347.5 36.7Q345.7 35.3 343.3 34.6Q340.8 33.9 337.9 33.9Q333.3 33.9 330 35.2Q326.8 36.5 325 39Q323.1 41.6 322.6 45.2Z" fill="currentColor"/></svg></a><div class="lg"><button id="lgb" type="button" aria-expanded="false" aria-controls="lang" aria-label="Language: English"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l30 20M60 40L30 20" stroke="#c8102e" stroke-width="3" transform="translate(-.8 1.200)"/><path d="M60 0L30 20M0 40l30-20" stroke="#c8102e" stroke-width="3" transform="translate(-.8 -1.200)"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="8"/></svg>English</button><div id="lang" hidden role="group" aria-label="Language"><button id="l-en" type="button" lang="en" aria-pressed="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#012169" d="M0 0h60v40H0z"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l30 20M60 40L30 20" stroke="#c8102e" stroke-width="3" transform="translate(-.8 1.200)"/><path d="M60 0L30 20M0 40l30-20" stroke="#c8102e" stroke-width="3" transform="translate(-.8 -1.200)"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#c8102e" stroke-width="8"/></svg>English</button><button id="l-no" type="button" lang="no" aria-pressed="false"><svg viewBox="0 0 22 16" aria-hidden="true"><path fill="#ba0c2f" d="M0 0h22v16H0z"/><path d="M8 0v16M0 8h22" stroke="#fff" stroke-width="4"/><path d="M8 0v16M0 8h22" stroke="#00205b" stroke-width="2"/></svg>Norsk</button><button id="l-so" type="button" lang="so" aria-pressed="false"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#4189dd" d="M0 0h60v40H0z"/><path fill="#fff" d="M30 9l2.470 7.600h7.990l-6.460 4.700 2.470 7.600L30 24.200l-6.470 4.700 2.470-7.600-6.460-4.700h7.990z"/></svg>Soomaali</button></div></div></div>
+<h1>Geiyre</h1><p class="role" data-no="Ingeniør i prosess- og gassteknologi" data-so="Injineer ku takhasusay teknoolojiyadda hab-socodka warshadaha iyo gaaska">Process and gas technology engineer</p><p class="lead" data-no="Prosjektleder for vann og avløp i Nannestad kommune. Jeg leder ledningsprosjekter fra planlegging til ferdig anlegg." data-so="Maamulaha mashaariicda biyaha iyo bullaacadaha ee degmada Nannestad, Norway. Waxaan hoggaamiyaa mashaariicda dhuumaha laga bilaabo qorshaynta ilaa dhismuhu ka dhammaado.">Project manager for water and wastewater at Nannestad municipality, Norway. I lead pipeline projects from planning to completed construction.</p>
+<nav aria-label="Menu"><i id="ind"></i><a href="#home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11.500L12 4l8 7.500V20h-5.500v-5.500h-5V20H4z"/></svg><span data-no="Hjem" data-so="Bogga hore">Home</span></a><a href="#projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h7v8H3zM14 8h7v8h-7zM10 12h4M10 5.500v13M14 5.500v13"/></svg><span data-no="Prosjekter" data-so="Mashaariicda">Projects</span></a><a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z"/></svg><span data-no="Kontakt" data-so="Xiriir">Contact</span></a></nav></aside>
+<style>
+nav{background:linear-gradient(135deg,#ffffff2e,#ffffff0f 55%,#ffffff1c);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);border:1px solid #ffffff5c;box-shadow:inset 0 1px 0 #ffffff66,inset 0 -10px 22px #ffffff0d,0 14px 34px #02081c80}nav::before,nav a::before{display:none!important}nav a,nav a[aria-current]{border:0!important;margin:0!important}
+nav a{position:relative;display:flex;align-items:center;gap:12px;min-height:50px;color:#d5def2;border-radius:99px;transition:color .25s}nav a:hover{color:#fff}nav a:focus-visible{outline-offset:-4px}
+nav svg{width:23px;height:23px;flex:none;fill:none;stroke:currentColor;stroke-width:1.900;stroke-linejoin:round;stroke-linecap:round}nav a[aria-current] svg{fill:#ffffff40}
+#ind{position:absolute;left:0;top:0;border-radius:99px;background:linear-gradient(135deg,#6fa8ff,#2f62d9 60%,#2450b8);border:1px solid #ffffff80;box-shadow:inset 0 1px 0 #ffffff8c,0 8px 24px #2f62d9b3;transition:transform .45s cubic-bezier(.3,1.350,.5,1),width .45s cubic-bezier(.3,1.350,.5,1),height .3s}
+@media(max-width:959px){nav{position:fixed!important;z-index:15;left:50%;translate:-50% 0;bottom:max(14px,env(safe-area-inset-bottom));margin:0!important;padding:6px;gap:0!important;flex-wrap:nowrap!important;border-radius:99px;width:max-content;max-width:calc(100vw - 24px);background:linear-gradient(135deg,#35529fcc,#14295acc)}nav a{padding:0 16px}nav a span{font-size:15px;white-space:nowrap}.bar{margin-bottom:28px!important}main{padding-bottom:112px!important}}
+@media(max-width:480px){nav a:not([aria-current]) span{position:absolute;opacity:0;pointer-events:none}nav a{padding:0 24px}}
+@media(min-width:960px){nav{position:relative;border-radius:30px;padding:8px;gap:4px!important;max-width:300px}nav a{padding:0 20px!important}aside{overflow:visible!important}}
+</style>
 
-<footer><span>© 2026 Geiyre.com</span></footer>
+<style>
+.cta{display:inline-block;margin-top:32px;padding:13px 24px;border-radius:8px;background:#fff;color:#0a1838;font-weight:700;text-decoration:none}
+.view[hidden]{display:none}.view h2{outline:0}
+main{padding-block:36px 40px}section{padding-bottom:clamp(64px,8vw,104px)}
+@media(min-width:960px){main{padding-top:52px}}
+.in{display:block}.in>div>h2{margin-bottom:14px}
+.pic{display:block;width:100%;margin:4px 0 30px;padding:20px;background:#0e2048;border:1px solid var(--rule);border-radius:12px}
+.pic text{font:600 27px Archivo,Arial,sans-serif;fill:#fff;text-anchor:middle}.pic .i{font-size:22px}
+.flow{stroke-dasharray:14 40;animation:f 3s linear infinite}
+.big{font-size:19px;color:#e6ecf8}
+#shaqada .in>ul{margin-top:28px}#shaqada .in>ul>li{padding-block:24px;border-top:1px solid var(--rule)}h3+p{margin-top:6px}
+.pr{display:grid;gap:40px}.pr>li{display:grid;grid-template-columns:clamp(72px,14vw,104px) 1fr;gap:clamp(16px,3vw,32px)}.pr svg{width:100%;display:block}
+.st li{position:relative;padding:0 0 30px 56px}.st li:last-child{padding-bottom:0}
+.st li::before{content:"";position:absolute;left:10px;top:0;bottom:0;width:16px;background:linear-gradient(90deg,#a9d2ff 0 25%,#1f7ae0 25%)}
+.st li::after{content:"";position:absolute;left:1px;top:0;width:34px;height:26px;border-radius:5px;background:#dfe5f2}
+dl{margin-top:28px}dl div{display:grid;grid-template-columns:minmax(0,7em) 1fr;gap:12px;padding-block:15px;border-top:1px solid var(--rule)}dt{color:#93a6cf}dd{color:#fff;font-weight:600;overflow-wrap:anywhere}
+.end{display:grid;gap:4px;padding-top:20px;border-top:1px solid var(--rule);font-size:15px;color:#93a6cf}
+</style>
+<main>
+<div class="view" data-v="home">
+<section id="aqoon"><div class="in"><h2 data-no="Prosess- og gassteknologi" data-so="Teknoolojiyadda hab-socodka iyo gaaska">Process and gas technology</h2>
+<svg class="pic" viewBox="0 0 720 560" role="img" aria-label="Process diagram: heat exchanger, separator, compressor, gas sphere, pump and water tank" fill="none" stroke-linejoin="round">
+<g stroke-width="11"><path d="M0 290H250" stroke="#b9c6e4"/><path d="M290 172V90H540" stroke="#ffc928"/><path d="M290 408V480H560M690 440H720" stroke="#5aa9ff"/></g>
+<g class="flow" stroke="#0a1838" stroke-width="3" stroke-linecap="round"><path d="M0 290H250"/><path d="M290 172V90H540"/><path d="M290 408V480H560"/></g>
+<g stroke="#8fa6d6" stroke-width="2.5" stroke-dasharray="6 6"><path d="M110 254V216M350 90V54M330 330H372"/></g>
+<g stroke="#fff" stroke-width="4" fill="#14295a">
+<circle cx="110" cy="290" r="37"/><path d="M73 290H90L100 268L120 312L130 290H147" fill="none"/>
+<path d="M176 274L212 306V274L176 306Z"/>
+<path d="M250 210Q250 170 290 170T330 210V370Q330 410 290 410T250 370Z"/>
+<circle cx="440" cy="90" r="36"/><path d="M414 65L474 78M414 115L474 102" />
+<path d="M556 150L540 246M654 150L670 246M605 180V246M526 246H684"/><circle cx="605" cy="106" r="72"/>
+<circle cx="430" cy="480" r="34"/><path d="M416 452L464 480L416 508Z"/>
+<path d="M492 464L528 496V464L492 496Z"/>
+<path d="M560 368Q625 334 690 368V514H560Z"/><path d="M546 514H704"/>
+</g>
+<path d="M253 330H327V370Q327 407 290 407T253 370Z" fill="#5aa9ff"/><path d="M562 418H688V512H562Z" fill="#5aa9ff"/>
+<path d="M254 214H326M254 224H326" stroke="#fff" stroke-width="2.5" stroke-dasharray="5 4"/>
+<path d="M534 106Q605 138 676 106" stroke="#ffc928" stroke-width="4"/>
+<g stroke="#8fa6d6" stroke-width="2.5" fill="#0a1838"><circle cx="110" cy="190" r="26"/><circle cx="350" cy="28" r="26"/><circle cx="398" cy="330" r="26"/></g>
+<g class="lab"><text class="i" x="110" y="198">TI</text><text class="i" x="350" y="36">PT</text><text class="i" x="398" y="338">LT</text>
+<text x="440" y="164" data-no="Gass" data-so="Gaaska">Gas</text><text x="430" y="428" data-no="Vann" data-so="Biyaha">Water</text><text x="150" y="400" data-no="Separator" data-so="Kala-sooce">Separator</text></g>
+</svg>
+<div><p class="big" data-no="Fagbakgrunnen min handler om hvordan gass og væske transporteres, behandles og styres trygt. De samme prinsippene ligger til grunn for et vann- og avløpsnett." data-so="Aqoontaydu waxay ku saabsan tahay sida gaaska iyo dareeraha si ammaan ah loo qaado, loo sifeeyo loona xakameeyo. Isla mabaadi'daas ayaa saldhig u ah shabakadda biyaha iyo bullaacadaha.">My background is in how gases and liquids are transported, treated and controlled safely. The same principles underlie a water and wastewater network.</p>
+<ul class="tags"><li data-no="Trykk og strømning" data-so="Cadaadiska iyo qulqulka">Pressure and flow</li><li data-no="Rør og ventiler" data-so="Dhuumaha iyo waalfadaha">Pipes and valves</li><li data-no="Pumper" data-so="Bambooyinka">Pumps</li><li data-no="Måling og styring" data-so="Cabbirka iyo xakamaynta">Measurement and control</li></ul></div>
+</div></section>
+<section id="shaqada"><div class="in">
+<div><h2 data-no="Det jeg jobber med" data-so="Waxa aan qabto">What I do</h2>
+<p class="say" data-no="Jeg arbeider på byggherresiden. Det vil si at jeg ivaretar kommunen og innbyggerne når nye ledninger planlegges, bygges og gjøres opp." data-so="Waxaan ka shaqeeyaa dhinaca milkiilaha mashruuca. Taas macnaheedu waa inaan ilaaliyo danta degmada iyo dadka deggan marka dhuumo cusub la qorsheynayo, la dhisayo, xisaabtoodana la xirayo.">I work on the client side. That means I look after the interests of the municipality and its residents when new pipelines are planned, built and settled.</p></div>
+<ul>
+<li><h3 data-no="Prosjektledelse" data-so="Hoggaaminta mashaariicda">Project management</h3><p data-no="Planer, fremdrift og samordning av rådgivere, entreprenører og kommunens egne fagfolk." data-so="Qorshayaasha, jadwalka iyo isku-dubbaridka la-taliyayaasha, qandaraaslayaasha iyo shaqaalaha degmada.">Plans, schedules and coordination of consultants, contractors and the municipality's own specialists.</p><ul class="tags"><li data-no="Fremdrift" data-so="Jadwal">Scheduling</li><li data-no="Samordning" data-so="Isku-dubbarid">Coordination</li></ul></li>
+<li><h3 data-no="Anskaffelser og kontrakter" data-so="Tartamada iyo qandaraasyada">Procurement and contracts</h3><p data-no="Tildelingskriterier, evaluering av tilbud og oppfølging av kontrakter etter NS 8406 og NS 8407." data-so="Shuruudaha tartanka, qiimaynta dalabyada iyo la socodka qandaraasyada ku salaysan heerarka Norway ee NS 8406 iyo NS 8407.">Award criteria, tender evaluation and contract follow-up under the Norwegian standards NS 8406 and NS 8407.</p><ul class="tags"><li>NS 8406</li><li>NS 8407</li><li>NS 3420</li></ul></li>
+<li><h3 data-no="Økonomistyring" data-so="Maaraynta kharashka">Cost control</h3><p data-no="Budsjett, prognose, kontroll av fakturaer og mengder, og sluttoppgjør." data-so="Miisaaniyadda, saadaasha kharashka, hubinta qaansheegyada iyo cabbirrada, iyo xisaab-xirka ugu dambeeya.">Budgets, forecasts, checking of invoices and quantities, and final settlement.</p><ul class="tags"><li data-no="Budsjett" data-so="Miisaaniyad">Budget</li><li data-no="Prognose" data-so="Saadaal">Forecast</li><li data-no="Sluttoppgjør" data-so="Xisaab-xir">Final settlement</li></ul></li>
+<li><h3 data-no="Data og rapportering" data-so="Xogta iyo warbixinta">Data and reporting</h3><p data-no="Oversikt over prosjektporteføljen og årlig rapportering av nye ledningsmeter til Hovedplan vann og avløp." data-so="Dulmarka dhammaan mashaariicda iyo warbixinta sannadlaha ah ee mitirrada dhuumaha cusub, taas oo ka mid ah qorshaha guud ee biyaha iyo bullaacadaha.">An overview of the project portfolio, and annual reporting of new pipeline metres to the municipal water and wastewater master plan.</p><ul class="tags"><li>Excel</li><li>SharePoint</li></ul></li>
+</ul></div><a class="cta" href="#projects" data-no="Se prosjektene" data-so="Eeg mashaariicda">See the projects</a></section>
+</div>
+<div class="view" data-v="projects">
+<section id="mashaariic"><div class="in">
+<h2 data-no="Prosjekter" data-so="Mashaariicda">Projects</h2>
+<ul class="pr">
+<li><svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="56" cy="58" r="46" fill="#0b1c44"/><circle cx="50" cy="50" r="46" fill="#dfe5f2"/><circle cx="50" cy="50" r="33" fill="#0b1c44"/><path d="M19 58a33 33 0 0 0 62 0Q66 52 50 58T19 58Z" fill="#93a3c4"/></svg><div><h3>Rustadmoen–Engervegen</h3><p data-no="Rørtrekking av ledning på 500 mm, etappe 1." data-so="Jiidista dhuun 500 mm ah oo dhulka hoostiisa marta, wejiga 1aad.">Pulling of a 500 mm pipeline, stage 1.</p><ul class="tags"><li>500 mm</li><li data-no="Etappe 1" data-so="Wejiga 1aad">Stage 1</li></ul></div></li>
+<li><svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="56" cy="58" r="40" fill="#0b1c44"/><circle cx="50" cy="50" r="40" fill="#1f7ae0"/><circle cx="50" cy="50" r="28" fill="#0b1c44"/><path d="M24 58a28 28 0 0 0 52 0Q64 52 50 58T24 58Z" fill="#7db4f2"/></svg><div><h3>Vestre Hurdalsveg</h3><p data-no="Utskifting av vannledninger." data-so="Beddelka dhuumaha biyaha la cabbo.">Replacement of water mains.</p><ul class="tags"><li data-no="Vann" data-so="Biyo">Water</li><li>NS 8407</li></ul></div></li>
+<li><svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="56" cy="58" r="42" fill="#0b1c44"/><circle cx="50" cy="50" r="42" fill="#dfe5f2"/><circle cx="50" cy="50" r="30" fill="#0b1c44"/><path d="M23 62a30 30 0 0 0 54 0Q64 57 50 62T23 62Z" fill="#93a3c4"/></svg><div><h3>Røtterudmoen</h3><p data-no="Avkloakkering: nytt vann- og avløpsanlegg for området." data-so="Shabakad biyo iyo bullaacad oo cusub oo loo dhisay deegaanka.">A new water and sewer system for the area.</p><ul class="tags"><li data-no="Vann" data-so="Biyo">Water</li><li data-no="Avløp" data-so="Bullaacad">Wastewater</li><li>NS 8406</li></ul></div></li>
+<li><svg viewBox="0 0 104 104" aria-hidden="true"><circle cx="42" cy="62" r="34" fill="#0b1c44"/><circle cx="37" cy="55" r="34" fill="#dfe5f2"/><circle cx="37" cy="55" r="23" fill="#0b1c44"/><circle cx="79" cy="33" r="23" fill="#1f7ae0"/><circle cx="79" cy="33" r="15" fill="#0b1c44"/></svg><div><h3 data-no="Bevervegen og Minkvegen" data-so="Bevervegen iyo Minkvegen">Bevervegen and Minkvegen</h3><p data-no="Forprosjekt for vann og avløp." data-so="Daraasadda iyo qorshaynta hore ee biyaha iyo bullaacadda.">Preliminary design for water and wastewater.</p><ul class="tags"><li data-no="Vann" data-so="Biyo">Water</li><li data-no="Avløp" data-so="Bullaacad">Wastewater</li></ul></div></li>
+</ul></div></section>
+<section id="habka"><div class="in">
+<h2 data-no="Fra behov til ferdig anlegg" data-so="Laga bilaabo baahida ilaa dhammaadka">From need to finished system</h2>
+<ol class="st">
+<li><h3 data-no="Behov" data-so="Baahida">Need</h3><p data-no="Hvor ledningsnettet svikter, eller hvor nye områder trenger tilknytning." data-so="Halka dhuumuhu ka daciifeen ama xaafad cusub ay u baahan tahay adeeg.">Where the network is failing, or where new areas need a connection.</p></li>
+<li><h3 data-no="Forprosjekt" data-so="Qorshaynta">Preliminary design</h3><p data-no="Løsninger, trasé og kostnad utredes før kommunen beslutter." data-so="Xalka, jidka dhuumaha iyo kharashka ayaa la daraaseeyaa ka hor inta aan go'aan la gaarin.">Solutions, route and cost are studied before the municipality decides.</p></li>
+<li><h3 data-no="Konkurranse" data-so="Tartanka">Tender</h3><p data-no="Tilbudene vurderes likt, etter kriterier som er kjent på forhånd." data-so="Dalabyada si siman ayaa loo qiimeeyaa, iyadoo la raacayo shuruudo hore loo shaaciyey.">Bids are assessed equally, against criteria known in advance.</p></li>
+<li><h3 data-no="Bygging" data-so="Dhismaha">Construction</h3><p data-no="Fremdrift, endringer og kostnader følges opp mot kontrakten." data-so="Jadwalka, isbeddellada iyo kharashka waxaa lala socdaa sida qandaraasku qorayo.">Progress, changes and costs are followed up against the contract.</p></li>
+<li><h3 data-no="Sluttoppgjør" data-so="Xisaab-xirka">Final settlement</h3><p data-no="Mengder og dokumentasjon kontrolleres før siste betaling." data-so="Cabbirrada iyo dukumentiyada ayaa la hubiyaa ka hor lacag-bixinta ugu dambaysa.">Quantities and documentation are checked before the last payment.</p></li>
+</ol></div></section>
+</div>
+<div class="view" data-v="contact">
+<section id="xiriir"><h2 data-no="Kontakt" data-so="Ila soo xiriir">Contact</h2><p data-no="Ta gjerne kontakt om vann og avløp, prosjektledelse eller ingeniørfaget." data-so="Haddii aad rabto inaan ka wada hadalno biyaha iyo bullaacadaha, hoggaaminta mashaariicda ama xirfadda injineernimada, ila soo xiriir.">Feel free to get in touch about water and wastewater, project management or engineering.</p>
+<dl>
+<div><dt data-no="Navn" data-so="Magaca">Name</dt><dd>Geiyre</dd></div>
+<div><dt data-no="Stilling" data-so="Shaqada">Position</dt><dd data-no="Prosjektleder, vann og avløp, Nannestad kommune" data-so="Maamule mashaariic, biyaha iyo bullaacadaha, degmada Nannestad">Project manager, water and wastewater, Nannestad municipality</dd></div>
+<div><dt data-no="Sted" data-so="Goobta">Location</dt><dd>Nannestad, Norway</dd></div>
+
+</dl>
+<style>
+.f{display:grid;gap:18px;margin-top:28px;max-width:620px}.f label{display:grid;gap:7px;color:#fff;font-weight:600;font-size:16px}
+.f :is(input,textarea){width:100%;font:16px/1.5 Archivo,Arial,sans-serif;color:#fff;background:#060f26;border:2px solid var(--g);border-radius:99px;padding:13px 22px;box-shadow:0 0 14px color-mix(in srgb,var(--g) 45%,transparent);outline:0}
+.f textarea{border-radius:26px;min-height:140px;resize:vertical;display:block}
+.f :is(input,textarea):focus{box-shadow:0 0 0 3px #fff,0 0 26px var(--g)}
+.f button{justify-self:start;display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 28px;border:0;border-radius:99px;background:linear-gradient(100deg,#d9b8ff,#a78bfa);color:#1d1038;font:700 17px Archivo,Arial,sans-serif;cursor:pointer;box-shadow:0 0 22px #b794f680}
+.f button:focus-visible{outline:3px solid #fff;outline-offset:3px}.f button:disabled{opacity:.6;cursor:wait}
+.f .hp{position:absolute;left:-9999px}#f-msg{margin:0;min-height:1.6em;color:#fff;font-weight:600}
+</style>
+<form class="f" id="f" novalidate>
+<label for="f-name" style="--g:#5aa9ff"><span data-no="Navnet ditt" data-so="Magacaaga">Your name</span><input id="f-name" name="name" autocomplete="name" maxlength="100" required></label>
+<label for="f-mail" style="--g:#f28bd0"><span data-no="E-posten din" data-so="Iimaylkaaga">Your email</span><input id="f-mail" name="email" type="email" autocomplete="email" maxlength="200" required></label>
+<label for="f-text" style="--g:#ffc928"><span data-no="Melding" data-so="Fariinta">Message</span><textarea id="f-text" name="message" maxlength="4000" required></textarea></label>
+<input class="hp" type="checkbox" name="botcheck" id="f-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button id="f-send" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 2l2.2 6.300L18.500 10.500l-6.300 2.200L10 19l-2.200-6.300L1.500 10.500l6.300-2.200zM19 15l1.100 2.900L23 19l-2.900 1.100L19 23l-1.100-2.900L15 19l2.900-1.100z"/></svg><span data-no="Send melding" data-so="Dir fariinta">Send message</span></button>
+<p id="f-msg" role="status"></p>
+</form>
+<script>
+{
+// Public form key from web3forms.com. It hides the receiving address; leave empty until it exists.
+const KEY='';
+const M={no:{fill:'Fyll ut alle feltene med en gyldig e-postadresse.',wait:'Sender …',ok:'Takk! Meldingen er sendt.',err:'Meldingen ble ikke sendt. Prøv igjen om litt.',off:'Skjemaet er ikke koblet til ennå. Ingenting ble sendt.'},
+en:{fill:'Fill in every field, with a valid email address.',wait:'Sending …',ok:'Thank you! Your message has been sent.',err:'Your message was not sent. Please try again shortly.',off:'The form is not connected yet. Nothing was sent.'},
+so:{fill:'Buuxi dhammaan meelaha, kuna qor iimayl sax ah.',wait:'Waa la dirayaa …',ok:'Mahadsanid! Fariintaada waa la diray.',err:'Fariinta lama dirin. Fadlan mar kale isku day.',off:'Foomku weli kuma xirna. Waxba lama dirin.'}};
+const f=document.getElementById('f'),out=document.getElementById('f-msg'),b=document.getElementById('f-send');
+const say=k=>out.textContent=(M[document.documentElement.lang]||M.en)[k];
+f.onsubmit=async e=>{e.preventDefault();
+if(!f.checkValidity()){say('fill');f.querySelector(':invalid').focus();return}
+if(!KEY){say('off');return}
+const d=new FormData(f);d.append('access_key',KEY);d.append('subject','Ny melding fra geiyre.com');d.append('from_name','Geiyre.com');
+b.disabled=true;say('wait');
+try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:d}),j=await r.json();if(!r.ok||!j.success)throw 0;f.reset();say('ok')}catch(x){say('err')}
+b.disabled=false};
+}
+</script>
+</section>
+</div>
+<footer><div class="end"><span>© 2026 Geiyre.com</span><span data-no="Personlig nettside. Den er ikke en offisiell side for Nannestad kommune." data-so="Waa bog shakhsiyeed, ma aha bogga rasmiga ah ee degmada Nannestad.">Personal website. It is not an official site of Nannestad municipality.</span></div></footer>
+</main>
+</div>
 <script>
 {
 const els=[...document.querySelectorAll('[data-so]')],bs=[...document.querySelectorAll('#lang button')];
 els.forEach(e=>e.dataset.en=e.textContent);
-const set=l=>{els.forEach(e=>e.textContent=e.dataset[l]);document.documentElement.lang=l;bs.forEach(b=>b.setAttribute('aria-pressed',b.lang===l))};
+const set=l=>{els.forEach(e=>e.textContent=e.dataset[l]);document.documentElement.lang=l;bs.forEach(b=>b.setAttribute('aria-pressed',b.lang===l));try{localStorage.setItem('geiyre-lang',l)}catch(e){}};
 bs.forEach(b=>b.onclick=()=>set(b.lang));
+let s;try{s=localStorage.getItem('geiyre-lang')}catch(e){}
+if(s==='so'||s==='no')set(s);
 const lb=document.getElementById('lgb'),lm=document.getElementById('lang');
 const openMenu=o=>{lm.hidden=!o;lb.setAttribute('aria-expanded',o)};
 const mark=()=>{const b=bs.find(b=>b.lang===document.documentElement.lang);lb.replaceChildren(b.querySelector('svg').cloneNode(true),b.textContent);lb.setAttribute('aria-label','Language: '+b.textContent)};
@@ -64,27 +204,14 @@ document.addEventListener('click',e=>{if(!e.target.closest('.lg'))openMenu(false
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!lm.hidden){openMenu(false);lb.focus()}});
 mark();
 
-}
-</script>
-<script>
-{
-// The year fills with water (blue) and gas (yellow), runs, then drains, every 12 seconds.
-const NS='http://www.w3.org/2000/svg',T=12000,still=matchMedia('(prefers-reduced-motion:reduce)');
-const L=[...document.querySelectorAll('.liq')].map(g=>{const ps=[...g.children],len=ps[0].getTotalLength();
-return{ps,len,a:+g.dataset.a,b:+g.dataset.b,col:ps[1].getAttribute('stroke'),big:+ps[1].getAttribute('stroke-width')>25}});
-const box=document.getElementById('sp'),vl=[...document.querySelectorAll('.vlv')];
-const S=Array.from({length:54},()=>{const e=document.createElementNS(NS,'circle');e.setAttribute('stroke','none');e.setAttribute('r',0);box.append(e);return{e,t:1}});let n=0,last=0;
-const spark=(x,y,c)=>{const s=S[n++%S.length],q=Math.random()*6.283,v=.06+Math.random()*.2;Object.assign(s,{x,y,vx:Math.cos(q)*v,vy:Math.sin(q)*v-.06,t:0,d:500+Math.random()*600});s.e.setAttribute('fill',Math.random()<.4?'#fff':c)};
-const draw=(now,dt)=>{const p=(now%T)/T;
-L.forEach(o=>{const fill=Math.min(1,Math.max(0,(p-o.a)/(o.b-o.a))),out=Math.min(1,Math.max(0,(p-.88-o.a*.12)/.07)),h=o.len*fill,t=o.len*out,on=h-t>1;
-o.ps.forEach((e,i)=>{e.style.visibility=on?'visible':'hidden';
-if(i<2){e.setAttribute('stroke-dasharray',(h-t)+' '+(o.len*2));e.setAttribute('stroke-dashoffset',-t)}
-else{const full=fill===1&&!out;e.setAttribute('stroke-opacity',full?.85:0);e.setAttribute('stroke-dasharray','22 70');e.setAttribute('stroke-dashoffset',-now*.16)}});
-if(o.big&&fill>0&&fill<1&&dt)for(let k=0;k<2;k++){const q=o.ps[0].getPointAtLength(h);spark(q.x,q.y,o.col)}});
-vl.forEach((v,i)=>{const s=[.08,.15,.15,.07][i],k=Math.min(1,Math.max(0,(p-s+.04)/.05))-Math.min(1,Math.max(0,(p-.95)/.04));v.setAttribute('transform','rotate('+(90-90*k)+')')});
-S.forEach(s=>{if(s.t>=1)return;s.t+=dt/s.d;s.vy+=dt*.00035;s.x+=s.vx*dt;s.y+=s.vy*dt;s.e.setAttribute('cx',s.x);s.e.setAttribute('cy',s.y);s.e.setAttribute('r',Math.max(0,5*(1-s.t)))})};
-let t0=0;const loop=t=>{if(still.matches){draw(T*.6,0);return}t0=t0||t;const dt=Math.min(50,t-(last||t));last=t;draw(t-t0,dt);requestAnimationFrame(loop)};
-draw(T*.6,0);requestAnimationFrame(loop);
+const links=[...document.querySelectorAll('nav a')],views=[...document.querySelectorAll('.view')];
+const show=move=>{const h=location.hash.slice(1),v=views.some(e=>e.dataset.v===h)?h:'home';
+views.forEach(e=>e.hidden=e.dataset.v!==v);document.documentElement.dataset.page=v;
+links.forEach(a=>a.hash==='#'+v?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+if(move)scrollTo({top:0,behavior:'instant'});slide()};
+const ind=document.getElementById('ind'),slide=()=>{const a=document.querySelector('nav a[aria-current]');if(!a)return;ind.style.width=a.offsetWidth+'px';ind.style.height=a.offsetHeight+'px';ind.style.transform=`translate(${a.offsetLeft}px,${a.offsetTop}px)`};
+const navSize=new ResizeObserver(slide);links.forEach(a=>navSize.observe(a));
+addEventListener('hashchange',()=>show(true));show();
 }
 </script>
 </body>
