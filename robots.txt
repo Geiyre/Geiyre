@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://geiyre.com/sitemap.xml
