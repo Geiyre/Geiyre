@@ -2,6 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<script>
+// Always use the secure address; the contact form only works there.
+if(/^(www\.)?geiyre\.com$/.test(location.hostname)&&(location.protocol==='http:'||location.hostname!=='geiyre.com'))location.replace('https://geiyre.com'+location.pathname+location.search+location.hash);
+</script>
 <title>Geiyre</title>
 <meta name="claude:search" content="Personal website of Geiyre, process and gas technology engineer and project manager for water and wastewater in Norway. In English, Norwegian and Somali, switched with flag buttons at the top. Visitors read about his field, projects and way of working. Four pages: home, projects, news and contact. Navy, with a fixed column for name and menu on the left, scrolling content on the right and a process flow diagram for gas and water. Portfolio, CV site, nettside.">
 <meta name="description" content="Process and gas technology engineer. Project manager for water and wastewater in Norway.">
@@ -34,6 +38,9 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--gas
 .pr svg path{transform-origin:50px 50px;animation:sway 4s ease-in-out infinite alternate}.pr li:nth-child(even) svg path{animation-delay:-2s}@keyframes sway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
 .view:not([hidden]){animation:come .4s ease-out}@keyframes come{from{opacity:0;transform:translateY(14px)}}
 .priv{font-size:15px;max-width:58ch;color:#a9bbe0}
+</style>
+<style>
+.f input:-webkit-autofill,.f input:-webkit-autofill:focus{-webkit-text-fill-color:#fff;caret-color:#fff;box-shadow:0 0 0 99px #071233 inset,0 0 14px color-mix(in srgb,var(--g) 45%,transparent);-webkit-box-shadow:0 0 0 99px #071233 inset,0 0 14px color-mix(in srgb,var(--g) 45%,transparent)}
 </style>
 </head>
 <body>
