@@ -186,23 +186,21 @@ dl{margin-top:28px}dl div{display:grid;grid-template-columns:minmax(0,7em) 1fr;g
 <input class="hp" type="checkbox" name="botcheck" id="f-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button id="f-send" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 2l2.2 6.300L18.500 10.500l-6.300 2.200L10 19l-2.200-6.300L1.500 10.500l6.300-2.200zM19 15l1.100 2.900L23 19l-2.900 1.100L19 23l-1.100-2.900L15 19l2.900-1.100z"/></svg><span data-no="Send melding" data-so="Dir fariinta">Send message</span></button>
 <p id="f-msg" role="status"></p>
-<p class="priv" data-no="Navnet, e-posten og meldingen brukes bare til å svare deg. Skjemaet sendes gjennom tjenesten Web3Forms." data-so="Magacaaga, iimaylkaaga iyo fariintaada waxaa loo isticmaalaa oo keliya in lagugu jawaabo. Foomka waxaa lagu diraa adeegga Web3Forms.">Your name, email and message are used only to reply to you. The form is sent through the service Web3Forms.</p>
+<p class="priv" data-no="Navnet, e-posten og meldingen brukes bare til å svare deg. Skjemaet sendes gjennom Cloudflare." data-so="Magacaaga, iimaylkaaga iyo fariintaada waxaa loo isticmaalaa oo keliya in lagugu jawaabo. Foomka waxaa lagu diraa Cloudflare.">Your name, email and message are used only to reply to you. The form is sent through Cloudflare.</p>
 </form>
 <script>
 {
-// Public form key from web3forms.com. It hides the receiving address; leave empty until it exists.
-const KEY='';
-const M={no:{fill:'Fyll ut alle feltene med en gyldig e-postadresse.',wait:'Sender …',ok:'Takk! Meldingen er sendt.',err:'Meldingen ble ikke sendt. Prøv igjen om litt.',off:'Skjemaet er ikke koblet til ennå. Ingenting ble sendt.'},
-en:{fill:'Fill in every field, with a valid email address.',wait:'Sending …',ok:'Thank you! Your message has been sent.',err:'Your message was not sent. Please try again shortly.',off:'The form is not connected yet. Nothing was sent.'},
-so:{fill:'Buuxi dhammaan meelaha, kuna qor iimayl sax ah.',wait:'Waa la dirayaa …',ok:'Mahadsanid! Fariintaada waa la diray.',err:'Fariinta lama dirin. Fadlan mar kale isku day.',off:'Foomku weli kuma xirna. Waxba lama dirin.'}};
+// Sent to a Cloudflare Worker on this domain, which holds the receiving address.
+const M={no:{fill:'Fyll ut alle feltene med en gyldig e-postadresse.',wait:'Sender …',ok:'Takk! Meldingen er sendt.',err:'Meldingen ble ikke sendt. Prøv igjen om litt.'},
+en:{fill:'Fill in every field, with a valid email address.',wait:'Sending …',ok:'Thank you! Your message has been sent.',err:'Your message was not sent. Please try again shortly.'},
+so:{fill:'Buuxi dhammaan meelaha, kuna qor iimayl sax ah.',wait:'Waa la dirayaa …',ok:'Mahadsanid! Fariintaada waa la diray.',err:'Fariinta lama dirin. Fadlan mar kale isku day.'}};
 const f=document.getElementById('f'),out=document.getElementById('f-msg'),b=document.getElementById('f-send');
 const say=k=>out.textContent=(M[document.documentElement.lang]||M.en)[k];
 f.onsubmit=async e=>{e.preventDefault();
 if(!f.checkValidity()){say('fill');f.querySelector(':invalid').focus();return}
-if(!KEY){say('off');return}
-const d=new FormData(f);d.append('access_key',KEY);d.append('subject','Ny melding fra geiyre.com');d.append('from_name','Geiyre.com');
+const d=new FormData(f);
 b.disabled=true;say('wait');
-try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{Accept:'application/json'},body:d}),j=await r.json();if(!r.ok||!j.success)throw 0;f.reset();say('ok')}catch(x){say('err')}
+try{const r=await fetch('/api/contact',{method:'POST',headers:{Accept:'application/json'},body:d}),j=await r.json();if(!r.ok||!j.success)throw 0;f.reset();say('ok')}catch(x){say('err')}
 b.disabled=false};
 }
 </script>
