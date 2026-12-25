@@ -42,6 +42,15 @@ a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--gas
 <style>
 .f input:-webkit-autofill,.f input:-webkit-autofill:focus{-webkit-text-fill-color:#fff;caret-color:#fff;box-shadow:0 0 0 99px #071233 inset,0 0 14px color-mix(in srgb,var(--g) 45%,transparent);-webkit-box-shadow:0 0 0 99px #071233 inset,0 0 14px color-mix(in srgb,var(--g) 45%,transparent)}
 </style>
+<style>
+.f[hidden],.okc[hidden]{display:none}
+.f button.busy svg{animation:spinb 1s linear infinite}@keyframes spinb{to{transform:rotate(360deg)}}.f button:active{transform:scale(.97)}
+#f-msg.bad{padding:14px 20px;border-radius:18px;background:#4a1230;border:2px solid #ff7a9c;animation:shk .4s}@keyframes shk{25%{transform:translateX(-7px)}75%{transform:translateX(7px)}}
+.okc{max-width:620px;margin-top:28px;padding:36px 28px;border-radius:28px;text-align:center;background:linear-gradient(135deg,#ffffff24,#ffffff0d);border:2px solid #5fe3a1;box-shadow:0 0 30px #5fe3a166;animation:okin .45s cubic-bezier(.3,1.4,.5,1);outline:0}@keyframes okin{from{opacity:0;transform:scale(.88)}}
+.okc svg{width:92px;height:92px;fill:none;stroke:#5fe3a1;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.okc circle{stroke-dasharray:1;animation:dr .6s ease-out both}.okc path{stroke-dasharray:1;animation:dr .4s .5s ease-out both}@keyframes dr{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.okc h3{margin:16px 0 0;color:#fff;font-size:28px;line-height:1.15}.okc p{margin:10px auto 0;max-width:38ch;color:#dbe5fb}
+.okc button{margin-top:22px;min-height:48px;padding:0 24px;border-radius:99px;border:1.5px solid #ffffff80;background:none;color:#fff;font:700 16px Archivo,Arial,sans-serif;cursor:pointer}.okc button:hover{background:#ffffff1f}.okc button:focus-visible{outline:3px solid #ffc928;outline-offset:3px}
+</style>
 </head>
 <body>
 <style>
@@ -195,6 +204,10 @@ dl{margin-top:28px}dl div{display:grid;grid-template-columns:minmax(0,7em) 1fr;g
 <p id="f-msg" role="status"></p>
 <p class="priv" data-no="Navnet, e-posten og meldingen brukes bare til å svare deg. Skjemaet sendes gjennom Cloudflare." data-so="Magacaaga, iimaylkaaga iyo fariintaada waxaa loo isticmaalaa oo keliya in lagugu jawaabo. Foomka waxaa lagu diraa Cloudflare.">Your name, email and message are used only to reply to you. The form is sent through Cloudflare.</p>
 </form>
+<div class="okc" id="f-ok" role="status" tabindex="-1" hidden><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" pathLength="1"/><path d="M30 52l14 14 27-31" pathLength="1"/></svg>
+<h3 data-no="Meldingen er sendt!" data-so="Fariinta waa la diray!">Message sent!</h3>
+<p data-no="Takk for at du tok kontakt. Jeg svarer deg på e-post." data-so="Waad ku mahadsan tahay la soo xiriirka. Iimayl ayaan kuugu soo jawaabi doonaa.">Thank you for getting in touch. I will reply to you by email.</p>
+<button type="button" id="f-new" data-no="Skriv en ny melding" data-so="Qor fariin kale">Write another message</button></div>
 <script>
 {
 // Sent to a Cloudflare Worker on this domain, which holds the receiving address.
@@ -202,13 +215,14 @@ const M={no:{fill:'Fyll ut alle feltene med en gyldig e-postadresse.',wait:'Send
 en:{fill:'Fill in every field, with a valid email address.',wait:'Sending …',ok:'Thank you! Your message has been sent.',err:'Your message was not sent. Please try again shortly.'},
 so:{fill:'Buuxi dhammaan meelaha, kuna qor iimayl sax ah.',wait:'Waa la dirayaa …',ok:'Mahadsanid! Fariintaada waa la diray.',err:'Fariinta lama dirin. Fadlan mar kale isku day.'}};
 const f=document.getElementById('f'),out=document.getElementById('f-msg'),b=document.getElementById('f-send');
-const say=k=>out.textContent=(M[document.documentElement.lang]||M.en)[k];
+const say=k=>{out.textContent=k?(M[document.documentElement.lang]||M.en)[k]:'';out.className='';if(k==='fill'||k==='err'){void out.offsetWidth;out.className='bad'}};
+const done=document.getElementById('f-ok');document.getElementById('f-new').onclick=()=>{done.hidden=true;f.hidden=false;document.getElementById('f-name').focus()};
 f.onsubmit=async e=>{e.preventDefault();
 if(!f.checkValidity()){say('fill');f.querySelector(':invalid').focus();return}
 const d=new FormData(f);
-b.disabled=true;say('wait');
-try{const r=await fetch('/api/contact',{method:'POST',headers:{Accept:'application/json'},body:d}),j=await r.json();if(!r.ok||!j.success)throw 0;f.reset();say('ok')}catch(x){say('err')}
-b.disabled=false};
+b.disabled=true;b.classList.add('busy');say('wait');
+try{const r=await fetch('/api/contact',{method:'POST',headers:{Accept:'application/json'},body:d}),j=await r.json();if(!r.ok||!j.success)throw 0;f.reset();say('');f.hidden=true;done.hidden=false;done.focus({preventScroll:true});done.scrollIntoView({block:'center',behavior:'smooth'})}catch(x){say('err')}
+b.disabled=false;b.classList.remove('busy')};
 }
 </script>
 </section>
