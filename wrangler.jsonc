@@ -1,0 +1,11 @@
+{
+  // geiyre.com on Cloudflare: the page itself plus the contact form. A push to main updates the site.
+  "name": "geiyre",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
+  "routes": [{ "pattern": "geiyre.com/*", "zone_name": "geiyre.com" }],
+  "workers_dev": false,
+  "send_email": [{ "name": "EMAIL" }],
+  "observability": { "enabled": true }
+}
