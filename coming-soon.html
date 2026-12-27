@@ -103,6 +103,17 @@ h1{margin:0;font-size:clamp(50px,9vw,124px);line-height:.98;font-weight:500;lett
 @media(max-width:760px){.r0{left:-31%;top:11%;width:46%}.r1{right:-29%;top:9%;width:42%}.r2{right:-40%;bottom:-6%;width:56%}.pv{max-width:270px;margin-inline:auto}.sg{max-width:330px}h1{font-size:clamp(44px,14vw,62px)}#cd ul{max-width:330px;margin-inline:auto}}
 @media(prefers-reduced-motion:no-preference){.rk img{animation:bob 11s ease-in-out infinite alternate}.r1 img{animation-duration:14s;animation-delay:-6s}.r2 img{animation-duration:13s;animation-delay:-3s}@keyframes bob{from{transform:translateY(-9px) rotate(-1.4deg)}to{transform:translateY(11px) rotate(1.4deg)}}}
 </style>
+<style>
+/* First screen fills the window, like the 2027 screen; logo and language stay in place while scrolling */
+#contact{scroll-margin-top:70px}body{padding-inline:0;padding-top:0}
+.fr{max-width:none;margin:0;border:0;border-radius:0;min-height:100vh;min-height:100svh}
+.fr header{position:fixed;top:0;left:0;right:0;width:100%;z-index:60;box-sizing:border-box;padding:16px clamp(16px,2.6vw,40px)}
+.fr header::before{content:"";position:absolute;inset:0;z-index:-1;background:#081330e6;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-bottom:1px solid #ffffff1f;opacity:0;transition:opacity .3s}.sc .fr header::before{opacity:1}
+.hl{padding-top:92px}#y7{margin-inline:0;width:100%}#contact,footer{padding-inline:18px}
+.r0{width:min(30%,520px)}.r1{width:min(28%,470px)}.r2{width:min(29%,500px)}
+@media(max-width:760px){.r0{width:46%;left:-34%}.r1{width:42%;right:-32%}.r2{width:56%;right:-48%}}
+@media(max-width:600px){.fr{margin:0;min-height:100svh}}
+</style>
 </head>
 <body>
 
@@ -240,6 +251,9 @@ const on=()=>{off();w0=y7.clientWidth;const c=y7.querySelector('canvas');c.getCo
 new IntersectionObserver(es=>{const e=es[es.length-1];if(e.intersectionRatio>=.45){if(!stop)on()}else if(e.intersectionRatio<.03)off()},{threshold:[0,.03,.45]}).observe(y7);
 addEventListener('resize',()=>{if(stop&&Math.abs(y7.clientWidth-w0)>2)on()});rm.addEventListener('change',()=>{if(stop)on()});
 }
+</script>
+<script>
+{const f=()=>document.documentElement.classList.toggle('sc',scrollY>innerHeight*.12);addEventListener('scroll',f,{passive:true});f()}
 </script>
 </body>
 </html>
