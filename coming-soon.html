@@ -116,6 +116,16 @@ body{padding-bottom:0}
 @media(max-width:760px){.r0{width:46%;left:-34%}.r1{width:42%;right:-32%}.r2{width:56%;right:-48%}}
 @media(max-width:600px){.fr{margin:0;min-height:100svh}}
 </style>
+<style>
+.cg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:stretch}.cl{min-width:0}.cg .f,.cg .okc{max-width:none}
+.ci{position:relative;overflow:hidden;min-width:0;padding:clamp(24px,3vw,44px);border-radius:28px;background:linear-gradient(160deg,#17407a,#2f3f6c 55%,#574c69);border:1px solid #ffffff2b}
+.ci h2{margin:0;position:relative}.ci ul{position:relative;z-index:1;display:grid;gap:26px;margin:28px 0 0;padding:0;list-style:none}.ci li{display:flex;gap:16px;align-items:flex-start}.ib{flex:none;display:grid;place-items:center;width:48px;height:48px;border-radius:15px;background:#0a1838b3;color:#ffd76a}
+.ci h3{margin:0;font-size:15px;font-weight:600;color:#ffd76a}.ci li p{margin:3px 0 0;color:#fff;font-size:19px;line-height:1.45;font-weight:500;overflow-wrap:anywhere}.ci li .su{font-size:16px;font-weight:400;color:#e3eaf9}
+.ci a{display:inline-block;padding:4px 0;color:#fff;text-underline-offset:4px}.ci a:hover{color:#ffd76a}.ci a:focus-visible{outline:3px solid #ffc928;outline-offset:3px;border-radius:4px}
+.ci>img{position:absolute;right:-130px;bottom:-120px;width:300px;height:auto;pointer-events:none}
+@media(max-width:900px){.cg{grid-template-columns:minmax(0,1fr);gap:40px}.ci>img{width:200px;right:-100px;bottom:-130px}.ci{padding-bottom:92px}.ci li p{font-size:18px}}
+@media(max-width:480px){.ci h2{font-size:25px}.ci li{gap:12px}.ib{width:42px;height:42px}.ci #em{font-size:16px}}
+</style>
 </head>
 <body>
 
@@ -133,7 +143,7 @@ body{padding-bottom:0}
 <div id="s-done" tabindex="-1" hidden><svg viewBox="0 0 60 60" width="60" height="60" aria-hidden="true"><circle cx="30" cy="30" r="27"/><path d="M18 31l8 8 16-18"/></svg><b data-no="Du står på listen!" data-so="Liiska ayaad ku jirtaa!">You are on the list!</b><span data-no="Jeg sender deg en e-post når nettsiden åpner." data-so="Iimayl ayaan kuu soo diri doonaa marka boggu furmo.">I will email you when the website opens.</span></div>
 <p class="pv" data-no="E-posten brukes bare til å gi deg beskjed. Du kan be om å bli slettet når som helst." data-so="Iimaylkaaga waxaa loo isticmaalaa oo keliya in lagugu soo sheego. Mar kasta waad codsan kartaa in la tirtiro.">Your email is only used to tell you this. You can ask to be removed at any time.</p></div></div></div>
 <section id="y7" aria-label="2027"><canvas aria-hidden="true"></canvas><p><span class="cs" data-no="Kommer snart" data-so="Dhowaan">Coming soon</span><span class="hn" data-no="Godt nytt år!" data-so="Sannad wanaagsan!">Happy New Year!</span></p></section></main>
-<section id="contact"><h2 data-no="Send meg en melding" data-so="Fariin ii soo dir">Send me a message</h2>
+<section id="contact"><div class="cg"><div class="cl"><h2 data-no="Send meg en melding" data-so="Fariin ii soo dir">Send me a message</h2>
 <style>
 .f{display:grid;gap:18px;margin-top:28px;max-width:620px}.f label{display:grid;gap:7px;color:#fff;font-weight:600;font-size:16px}
 .f :is(input,textarea){width:100%;font:16px/1.5 Archivo,Arial,sans-serif;color:#fff;background:#060f26;border:2px solid var(--g);border-radius:99px;padding:13px 22px;box-shadow:0 0 14px color-mix(in srgb,var(--g) 45%,transparent);outline:0}
@@ -150,12 +160,11 @@ body{padding-bottom:0}
 <input class="hp" type="checkbox" name="botcheck" id="f-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <button id="f-send" type="submit"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 2l2.2 6.300L18.500 10.500l-6.300 2.200L10 19l-2.200-6.300L1.500 10.500l6.300-2.200zM19 15l1.100 2.900L23 19l-2.900 1.100L19 23l-1.100-2.900L15 19l2.900-1.100z"/></svg><span data-no="Send melding" data-so="Dir fariinta">Send message</span></button>
 <p id="f-msg" role="status"></p>
-<p class="priv" data-no="Brukes bare til å svare deg." data-so="Waxaa loo isticmaalaa oo keliya in lagugu soo jawaabo.">Only used to reply to you.</p>
 </form>
 <div class="okc" id="f-ok" role="status" tabindex="-1" hidden><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" pathLength="1"/><path d="M30 52l14 14 27-31" pathLength="1"/></svg>
 <h3 data-no="Meldingen er sendt!" data-so="Fariinta waa la diray!">Message sent!</h3>
 <p data-no="Takk for at du tok kontakt. Jeg svarer deg på e-post." data-so="Waad ku mahadsan tahay la soo xiriirka. Iimayl ayaan kuugu soo jawaabi doonaa.">Thank you for getting in touch. I will reply to you by email.</p>
-<button type="button" id="f-new" data-no="Skriv en ny melding" data-so="Qor fariin kale">Write another message</button></div>
+<button type="button" id="f-new" data-no="Skriv en ny melding" data-so="Qor fariin kale">Write another message</button></div></div><aside class="ci" aria-labelledby="ci-h"><h2 id="ci-h" data-no="Kontaktinformasjon" data-so="Xogta xiriirka">Contact information</h2><ul><li><span class="ib"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.500 3.500-7 8-7s8 2.500 8 7"/></svg></span><div><h3 data-no="Navn" data-so="Magaca">Name</h3><p>Geiyre</p><p class="su" data-no="Ingeniør innen prosess- og gassteknologi" data-so="Injineer ku takhasusay teknoolojiyadda hab-socodka warshadaha iyo gaaska">Process and gas technology engineer</p></div></li><li><span class="ib"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.200 7-11.500A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg></span><div><h3 data-no="Adresse" data-so="Cinwaanka">Address</h3><p>Lunden 12b<br>0596 Oslo<br><span data-no="Norge" data-so="Noorweey">Norway</span></p></div></li><li><span class="ib"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7.500l8 6 8-6"/></svg></span><div><h3 data-no="E-post" data-so="Iimayl">Email</h3><p><a id="em" href="#contact"></a></p></div></li></ul><img src="img/stone0-s.webp" alt="" loading="lazy"></aside></div>
 <script>
 {
 // Sent to a Cloudflare Worker on this domain, which holds the receiving address.
@@ -256,6 +265,10 @@ addEventListener('resize',()=>{if(stop&&Math.abs(y7.clientWidth-w0)>2)on()});rm.
 </script>
 <script>
 {const f=()=>document.documentElement.classList.toggle('sc',scrollY>innerHeight*.12);addEventListener('scroll',f,{passive:true});f()}
+</script>
+<script>
+{// Put together here so that address collectors do not find it in the page source.
+const a=document.getElementById('em'),x=['geiyre','com'],m=['mohamed','geiyre'].join('.')+String.fromCharCode(64)+x.join('.');a.href='mail'+'to:'+m;a.append(m.split('@')[0],document.createElement('wbr'),'@'+m.split('@')[1])}
 </script>
 </body>
 </html>
