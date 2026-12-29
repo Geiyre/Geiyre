@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "wrangler dev --local",
     "dev:open": "wrangler dev --local --var SITE_MODE:open",
+    "texts": "node scripts/texts.mjs",
     "news": "node scripts/news.mjs",
     "deploy": "wrangler deploy",
     "test": "node --test tests/*.test.mjs",

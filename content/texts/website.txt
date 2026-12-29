@@ -1,0 +1,716 @@
+# TEKSTENE PÅ HELE NETTSIDEN
+#
+# Slik retter du:
+#   1. Endre teksten etter EN:, NO: eller SO:
+#   2. Ikke endre tallet i [klammene]
+#   3. Trykk «Commit changes». Nettsiden er oppdatert etter omtrent ett minutt.
+#
+# EN = engelsk, NO = norsk, SO = somali. Linjer som begynner med # vises ikke.
+
+
+# ===== MENYEN =====
+
+[1]
+EN: Home
+NO: Hjem
+SO: Bogga hore
+
+[2]
+EN: About
+NO: Om meg
+SO: Igu saabsan
+
+[3]
+EN: Projects
+NO: Prosjekter
+SO: Mashaariicda
+
+[4]
+EN: News
+NO: Nyheter
+SO: Warar
+
+[5]
+EN: Contact
+NO: Kontakt
+SO: Xiriir
+
+
+# ===== HJEM =====
+
+[6]
+EN: Process and gas technology engineer
+NO: Ingeniør i prosess- og gassteknologi
+SO: Injineer ku takhasusay teknoolojiyadda hab-socodka warshadaha iyo gaaska
+
+[7]
+EN: Senior project manager for water and wastewater in Norway, in the industry since 2017. I lead pipeline projects from planning to completed construction.
+NO: Senior prosjektleder for vann og avløp, i bransjen siden 2017. Jeg leder ledningsprosjekter fra planlegging til ferdig anlegg.
+SO: Maamulaha sare ee mashaariicda biyaha iyo bullaacadaha ee Norway, shaqadana ku jira tan iyo 2017. Waxaan hoggaamiyaa mashaariicda dhuumaha laga bilaabo qorshaynta ilaa dhismuhu ka dhammaado.
+
+[8]
+EN: See the projects
+NO: Se prosjektene
+SO: Eeg mashaariicda
+
+[9]
+EN: Contact me
+NO: Ta kontakt
+SO: Ila soo xiriir
+
+[10]
+EN: Gas rises. Water sinks.
+NO: Gassen stiger. Vannet synker.
+SO: Gaasku kor buu u kacaa. Biyuhu hoos bay u degaan.
+
+[11]
+EN: My background is in how gases and liquids are transported, treated and controlled safely.
+NO: Fagbakgrunnen min handler om hvordan gass og væske transporteres, behandles og styres trygt.
+SO: Aqoontaydu waxay ku saabsan tahay sida gaaska iyo dareeraha si ammaan ah loo qaado, loo sifeeyo loona xakameeyo.
+
+[12]
+EN: Pressure and flow
+NO: Trykk og strømning
+SO: Cadaadiska iyo qulqulka
+
+[13]
+EN: The same principles underlie a water and wastewater network.
+NO: De samme prinsippene ligger til grunn for et vann- og avløpsnett.
+SO: Isla mabaadi'daas ayaa saldhig u ah shabakadda biyaha iyo bullaacadaha.
+
+[14]
+EN: Process and gas technology
+NO: Prosess- og gassteknologi
+SO: Teknoolojiyadda hab-socodka iyo gaaska
+
+[15]
+EN: Pipes and valves
+NO: Rør og ventiler
+SO: Dhuumaha iyo waalfadaha
+
+[16]
+EN: Pumps
+NO: Pumper
+SO: Bambooyinka
+
+[17]
+EN: Measurement and control
+NO: Måling og styring
+SO: Cabbirka iyo xakamaynta
+
+[18]
+EN: Gas
+NO: Gass
+SO: Gaaska
+
+[19]
+EN: Water
+NO: Vann
+SO: Biyaha
+
+[20]
+EN: Separator
+NO: Separator
+SO: Kala-sooce
+
+[21]
+EN: Heating
+NO: Oppvarming
+SO: Kululayn
+
+[22]
+EN: The heat exchanger brings the mixture to the right temperature.
+NO: Varmeveksleren gir blandingen riktig temperatur.
+SO: Kuleyliyuhu wuxuu isku-darka gaarsiiyaa heerkulka saxda ah.
+
+[23]
+EN: Separation
+NO: Separasjon
+SO: Kala-soocid
+
+[24]
+EN: Gas rises and water sinks.
+NO: Gassen stiger, og vannet synker.
+SO: Gaasku kor buu u kacaa, biyuhuna hoos bay u degaan.
+
+[25]
+EN: Compression
+NO: Kompresjon
+SO: Cadaadin
+
+[26]
+EN: The compressor raises the gas pressure.
+NO: Kompressoren øker trykket i gassen.
+SO: Kombaresarku wuxuu kordhiyaa cadaadiska gaaska.
+
+[27]
+EN: Pumping
+NO: Pumping
+SO: Bambayn
+
+[28]
+EN: The pump sends the water onwards.
+NO: Pumpen sender vannet videre.
+SO: Bambadu biyaha ayay horay u dirtaa.
+
+[29]
+EN: Storage
+NO: Lagring
+SO: Kaydin
+
+[30]
+EN: Gas and water are stored safely.
+NO: Gass og vann lagres trygt.
+SO: Gaaska iyo biyaha si ammaan ah ayaa loo kaydiyaa.
+
+[31]
+EN: What I do
+NO: Det jeg jobber med
+SO: Waxa aan qabto
+
+[32]
+EN: I work on the client side. That means I look after the interests of the municipality and its residents when new pipelines are planned, built and settled.
+NO: Jeg arbeider på byggherresiden. Det vil si at jeg ivaretar kommunen og innbyggerne når nye ledninger planlegges, bygges og gjøres opp.
+SO: Waxaan ka shaqeeyaa dhinaca milkiilaha mashruuca. Taas macnaheedu waa inaan ilaaliyo danta degmada iyo dadka deggan marka dhuumo cusub la qorsheynayo, la dhisayo, xisaabtoodana la xirayo.
+
+[33]
+EN: Project management
+NO: Prosjektledelse
+SO: Hoggaaminta mashaariicda
+
+[34]
+EN: Plans, schedules and coordination of consultants, contractors and the municipality's own specialists.
+NO: Planer, fremdrift og samordning av rådgivere, entreprenører og kommunens egne fagfolk.
+SO: Qorshayaasha, jadwalka iyo isku-dubbaridka la-taliyayaasha, qandaraaslayaasha iyo shaqaalaha degmada.
+
+[35]
+EN: Scheduling
+NO: Fremdrift
+SO: Jadwal
+
+[36]
+EN: Coordination
+NO: Samordning
+SO: Isku-dubbarid
+
+[37]
+EN: Procurement and contracts
+NO: Anskaffelser og kontrakter
+SO: Tartamada iyo qandaraasyada
+
+[38]
+EN: Award criteria, tender evaluation and contract follow-up under the Norwegian standards NS 8406 and NS 8407.
+NO: Tildelingskriterier, evaluering av tilbud og oppfølging av kontrakter etter NS 8406 og NS 8407.
+SO: Shuruudaha tartanka, qiimaynta dalabyada iyo la socodka qandaraasyada ku salaysan heerarka Norway ee NS 8406 iyo NS 8407.
+
+[39]
+EN: Cost control
+NO: Økonomistyring
+SO: Maaraynta kharashka
+
+[40]
+EN: Budgets, forecasts, checking of invoices and quantities, and final settlement.
+NO: Budsjett, prognose, kontroll av fakturaer og mengder, og sluttoppgjør.
+SO: Miisaaniyadda, saadaasha kharashka, hubinta qaansheegyada iyo cabbirrada, iyo xisaab-xirka ugu dambeeya.
+
+[41]
+EN: Budget
+NO: Budsjett
+SO: Miisaaniyad
+
+[42]
+EN: Forecast
+NO: Prognose
+SO: Saadaal
+
+[43]
+EN: Final settlement
+NO: Sluttoppgjør
+SO: Xisaab-xir
+
+[44]
+EN: Data and reporting
+NO: Data og rapportering
+SO: Xogta iyo warbixinta
+
+[45]
+EN: An overview of the project portfolio, and annual reporting of new pipeline metres to the municipal water and wastewater master plan.
+NO: Oversikt over prosjektporteføljen og årlig rapportering av nye ledningsmeter til Hovedplan vann og avløp.
+SO: Dulmarka dhammaan mashaariicda iyo warbixinta sannadlaha ah ee mitirrada dhuumaha cusub, taas oo ka mid ah qorshaha guud ee biyaha iyo bullaacadaha.
+
+[46]
+EN: All projects
+NO: Alle prosjekter
+SO: Dhammaan mashaariicda
+
+[47]
+EN: Pipe pulling of a large main
+NO: Rørtrekking av stor hovedledning
+SO: Jiidista dhuun weyn
+
+[48]
+EN: A new large-diameter pipe is pulled into place, so that less of the ground has to be dug up.
+NO: Et nytt rør i stor dimensjon trekkes på plass, slik at mindre av terrenget må graves opp.
+SO: Dhuun cusub oo weyn ayaa meesheeda loo jiidaa, si dhul yar uun loo qodo.
+
+[49]
+EN: My role:
+NO: Min rolle: 
+SO: Doorkayga: 
+
+[50]
+EN: planning, follow-up of the contractor, progress and cost.
+NO: planlegging, oppfølging av entreprenør, fremdrift og økonomi.
+SO: qorshaynta, la socodka qandaraaslaha, jadwalka iyo kharashka.
+
+[51]
+EN: Water
+NO: Vann
+SO: Biyo
+
+[52]
+EN: Trenchless method
+NO: Grøftefri metode
+SO: Qodis la’aan
+
+[53]
+EN: Replacement of water mains
+NO: Utskifting av vannledninger
+SO: Beddelka dhuumaha biyaha
+
+[54]
+EN: Old water mains are replaced to give a safer supply and fewer leaks.
+NO: Gamle vannledninger byttes ut for å gi tryggere vannforsyning og færre lekkasjer.
+SO: Dhuumihii hore ee biyaha ayaa la beddelaa si biyuhu ammaan u ahaadaan, daadashaduna u yaraato.
+
+[55]
+EN: contract follow-up, change orders and cost control.
+NO: kontraktsoppfølging, endringer og økonomistyring.
+SO: la socodka qandaraaska, isbeddellada iyo maaraynta kharashka.
+
+[56]
+EN: NS 8407
+NO: NS 8407
+SO: NS 8407
+
+[57]
+EN: New water and sewer system for homes
+NO: Nytt vann- og avløpsanlegg for boliger
+SO: Shabakad cusub oo biyo iyo bullaacad ah oo guryaha loogu talagalay
+
+[58]
+EN: Homes are connected to a shared network with new pipes and manholes.
+NO: Boliger kobles til felles nett med nye ledninger og kummer.
+SO: Guryaha waxaa lagu xiraa shabakad guud oo leh dhuumo iyo godad cusub.
+
+[59]
+EN: construction follow-up, quantity control and final settlement.
+NO: oppfølging av byggingen, mengdekontroll og sluttoppgjør.
+SO: la socodka dhismaha, hubinta cabbirrada iyo xisaab-xirka.
+
+[60]
+EN: Wastewater
+NO: Avløp
+SO: Bullaacad
+
+[61]
+EN: NS 8406
+NO: NS 8406
+SO: NS 8406
+
+[62]
+EN: All news
+NO: Alle nyheter
+SO: Dhammaan wararka
+
+
+# ===== OM =====
+
+[63]
+EN: About me
+NO: Om meg
+SO: Igu saabsan
+
+[64]
+EN: I am a process and gas technology engineer and a senior project manager for water and wastewater. I like projects where engineering, cost and contract have to fit together, and where the result is something people use every day: clean water and safe drainage.
+NO: Jeg er ingeniør i prosess- og gassteknologi og senior prosjektleder for vann og avløp. Jeg liker prosjekter der teknikk, økonomi og kontrakt må henge sammen, og der resultatet er noe folk bruker hver dag: rent vann og trygt avløp.
+SO: Waxaan ahay injineer ku takhasusay teknoolojiyadda hab-socodka iyo gaaska, waxaana maamulaa mashaariicda biyaha iyo bullaacadaha. Waxaan jeclahay mashaariicda farsamada, kharashka iyo qandaraasku ay isla socdaan, natiijaduna tahay wax dadku maalin walba isticmaalaan: biyo nadiif ah iyo bullaacad ammaan ah.
+
+[65]
+EN: See my profile on LinkedIn
+NO: Se profilen på LinkedIn
+SO: Ka eeg LinkedIn
+
+[66]
+EN: In numbers
+NO: I tall
+SO: Tirooyin ahaan
+
+[67]
+EN: In the industry since
+NO: I bransjen siden
+SO: Shaqada ku jira tan iyo
+
+[68]
+EN: ECTS credits in engineering
+NO: studiepoeng i ingeniørfag
+SO: dhibcood oo injineernimo ah
+
+[69]
+EN: steps from A to Z in a project
+NO: steg fra A til Å i et prosjekt
+SO: tallaabo oo mashruuc ah, bilow ilaa dhammaad
+
+[70]
+EN: languages on this website
+NO: språk på denne nettsiden
+SO: luqadood oo boggan ah
+
+[71]
+EN: Experience
+NO: Erfaring
+SO: Khibradda
+
+[72]
+EN: Senior project manager, water and wastewater
+NO: Senior prosjektleder, vann og avløp
+SO: Maamulaha sare ee mashaariicda biyaha iyo bullaacadaha
+
+[73]
+EN: Municipal sector, Norway
+NO: Kommunal sektor, Norge
+SO: Waaxda degmooyinka, Norway
+
+[74]
+EN: Current position
+NO: Nåværende stilling
+SO: Shaqada hadda
+
+[75]
+EN: I lead water and wastewater projects from A to Z, from the first need to handover and final settlement.
+NO: Jeg leder vann- og avløpsprosjekter fra A til Å, fra første behov til overtakelse og sluttoppgjør.
+SO: Waxaan hoggaamiyaa mashaariicda biyaha iyo bullaacadaha bilow ilaa dhammaad, laga bilaabo baahida ilaa wareejinta iyo xisaab-xirka.
+
+[76]
+EN: I prepare and evaluate tenders and mini-competitions.
+NO: Jeg forbereder og evaluerer anbud og minikonkurranser.
+SO: Waxaan diyaariyaa oo qiimeeyaa tartamada qandaraasyada.
+
+[77]
+EN: I follow up contracts under NS 8406 and NS 8407, including change orders and claims.
+NO: Jeg følger opp kontrakter etter NS 8406 og NS 8407, også endringer og krav.
+SO: Waxaan la socdaa qandaraasyada NS 8406 iyo NS 8407, oo ay ku jiraan isbeddellada iyo sheegashooyinka.
+
+[78]
+EN: I control budgets, forecasts, invoices and measured quantities.
+NO: Jeg styrer budsjett og prognose, og kontrollerer fakturaer og mengder.
+SO: Waxaan maamulaa miisaaniyadda iyo saadaasha, waxaanan hubiyaa qaansheegyada iyo cabbirrada.
+
+[79]
+EN: I write case documents for political decisions.
+NO: Jeg skriver saksfremlegg til politisk behandling.
+SO: Waxaan qoraa warqadaha go’aannada siyaasadeed ee degmada.
+
+[80]
+EN: In the industry since 2017
+NO: I bransjen siden 2017
+SO: Shaqadan tan iyo 2017
+
+[81]
+EN: Started in Tromsø
+NO: Startet i Tromsø
+SO: Waxaan ka bilaabay Tromsø
+
+[82]
+EN: I have worked with water and wastewater for several Norwegian municipalities.
+NO: Jeg har jobbet med vann og avløp for flere norske kommuner.
+SO: Waxaan biyaha iyo bullaacadaha uga shaqeeyey dhowr degmo oo Norway ah.
+
+[83]
+EN: Experience from small and large projects on the client side.
+NO: Erfaring fra små og store prosjekter, på byggherresiden.
+SO: Khibrad mashaariic yaryar iyo kuwo waaweyn, dhinaca milkiilaha mashruuca.
+
+[84]
+EN: Education
+NO: Utdanning
+SO: Waxbarashada
+
+[85]
+EN: Bachelor in engineering, process technology
+NO: Bachelor i ingeniørfag, prosessteknologi
+SO: Shahaadada koowaad (Bachelor) ee injineernimada, teknoolojiyadda hab-socodka
+
+[86]
+EN: UiT The Arctic University of Norway
+NO: UiT Norges arktiske universitet
+SO: UiT, Jaamacadda Arktiga ee Norway
+
+[87]
+EN: Engineering degree with a focus on process and gas technology.
+NO: Ingeniørutdanning med vekt på prosess- og gassteknologi.
+SO: Waxbarasho injineernimo oo diiradda saarta teknoolojiyadda hab-socodka iyo gaaska.
+
+[88]
+EN: Three-year programme, 180 ECTS credits.
+NO: Treårig studium, 180 studiepoeng.
+SO: Barnaamij saddex sano ah, 180 dhibcood oo waxbarasho.
+
+[89]
+EN: Winter in Tromsø.
+NO: Vinter i Tromsø.
+SO: Jiilaalka Tromsø.
+
+[90]
+EN: Skills
+NO: Kompetanse
+SO: Xirfadaha
+
+[91]
+EN: Engineering
+NO: Ingeniørfag
+SO: Injineernimada
+
+[92]
+EN: Pipes, valves and pumps
+NO: Rør, ventiler og pumper
+SO: Dhuumaha, waalfadaha iyo bambooyinka
+
+[93]
+EN: Contracts and standards
+NO: Kontrakter og standarder
+SO: Qandaraasyada iyo heerarka
+
+[94]
+EN: NS 8406 and NS 8407
+NO: NS 8406 og NS 8407
+SO: NS 8406 iyo NS 8407
+
+[95]
+EN: NS 3420 specifications
+NO: Beskrivelser etter NS 3420
+SO: Tilmaamaha NS 3420
+
+[96]
+EN: Public procurement
+NO: Offentlige anskaffelser
+SO: Iibsiga dawladda
+
+[97]
+EN: Management and tools
+NO: Styring og verktøy
+SO: Maamulka iyo qalabka
+
+[98]
+EN: Progress and cost control
+NO: Fremdrift og økonomistyring
+SO: La socodka jadwalka iyo kharashka
+
+[99]
+EN: Final settlement
+NO: Sluttoppgjør
+SO: Xisaab-xirka
+
+[100]
+EN: Excel and SharePoint
+NO: Excel og SharePoint
+SO: Excel iyo SharePoint
+
+
+# ===== PROSJEKTER =====
+
+[101]
+EN: Examples of the types of projects I have led, described in general terms.
+NO: Eksempler på typer prosjekter jeg har ledet, beskrevet generelt.
+SO: Tusaalooyin ku saabsan noocyada mashaariicda aan hoggaamiyey, oo guud ahaan loo sharraxay.
+
+[102]
+EN: Preliminary design for water and wastewater
+NO: Forprosjekt for vann og avløp
+SO: Qorshaynta hore ee biyaha iyo bullaacadda
+
+[103]
+EN: Solutions, routes and costs are studied before the decision to build.
+NO: Løsninger, trasé og kostnader utredes før det besluttes å bygge.
+SO: Xalka, jidka dhuumaha iyo kharashka ayaa la daraaseeyaa ka hor go’aanka dhismaha.
+
+[104]
+EN: ordering the study, follow-up of consultants and documents for the decision.
+NO: bestilling, oppfølging av rådgivere og beslutningsgrunnlag.
+SO: dalbashada daraasadda, la socodka la-taliyayaasha iyo warqadaha go’aanka.
+
+[105]
+EN: Planning
+NO: Planlegging
+SO: Qorshayn
+
+[106]
+EN: Projects from A to Z
+NO: Prosjekter fra A til Å
+SO: Mashaariic bilow ilaa dhammaad
+
+[107]
+EN: I follow the project all the way, from the first idea to a finished and paid system.
+NO: Jeg følger prosjektet hele veien, fra første idé til anlegget er ferdig og oppgjort.
+SO: Mashruuca waxaan la socdaa laga bilaabo fikradda koowaad ilaa uu dhammaado oo xisaabtiisu xiranto.
+
+[108]
+EN: Need
+NO: Behov
+SO: Baahida
+
+[109]
+EN: I map where the network is failing or where new areas need a connection.
+NO: Jeg kartlegger hvor ledningsnettet svikter, eller hvor nye områder trenger tilknytning.
+SO: Waxaan ogaadaa halka shabakaddu ka daciiftay ama xaafad cusub ay u baahan tahay adeeg.
+
+[110]
+EN: Preliminary design
+NO: Forprosjekt
+SO: Qorshaynta hore
+
+[111]
+EN: Solutions, routes, risks and costs are compared.
+NO: Løsninger, trasé, risiko og kostnader sammenlignes.
+SO: Xalka, jidka dhuumaha, khatarta iyo kharashka ayaa la isbarbar dhigaa.
+
+[112]
+EN: Decision and budget
+NO: Beslutning og budsjett
+SO: Go’aanka iyo miisaaniyadda
+
+[113]
+EN: I prepare the basis for the decision and the funding.
+NO: Jeg lager grunnlaget for vedtak og finansiering.
+SO: Waxaan diyaariyaa warqadaha go’aanka iyo maalgelinta.
+
+[114]
+EN: Detailed design
+NO: Detaljprosjektering
+SO: Naqshadda faahfaahsan
+
+[115]
+EN: Drawings, quantities and specifications are followed up with the consultants.
+NO: Tegninger, mengder og beskrivelse følges opp med rådgiverne.
+SO: Sawirrada, cabbirrada iyo tilmaamaha waxaan kala shaqeeyaa la-taliyayaasha.
+
+[116]
+EN: Tender and contract
+NO: Konkurranse og kontrakt
+SO: Tartanka iyo qandaraaska
+
+[117]
+EN: Bids are assessed against known criteria, and the contract is signed.
+NO: Tilbudene vurderes etter kjente kriterier, og kontrakten inngås.
+SO: Dalabyada waxaa lagu qiimeeyaa shuruudo la yaqaan, qandaraaskana waa la saxiixaa.
+
+[118]
+EN: Construction
+NO: Bygging
+SO: Dhismaha
+
+[119]
+EN: I follow up progress, quality, safety, changes and costs.
+NO: Jeg følger opp fremdrift, kvalitet, sikkerhet, endringer og økonomi.
+SO: Waxaan la socdaa jadwalka, tayada, badbaadada, isbeddellada iyo kharashka.
+
+[120]
+EN: Handover
+NO: Overtakelse
+SO: Wareejinta
+
+[121]
+EN: The system is tested, checked and handed over to operations.
+NO: Anlegget testes, kontrolleres og overleveres til drift.
+SO: Nidaamka waa la tijaabiyaa, la hubiyaa, kadibna waxaa lagu wareejiyaa hawlgalka.
+
+[122]
+EN: Quantities and documentation are checked before the last payment.
+NO: Mengder og dokumentasjon kontrolleres før siste betaling.
+SO: Cabbirrada iyo dukumentiyada ayaa la hubiyaa ka hor lacag-bixinta ugu dambaysa.
+
+
+# ===== KONTAKT =====
+
+[123]
+EN: Write to me. I will reply.
+NO: Skriv til meg. Jeg svarer deg.
+SO: Ii soo qor. Waan kuu soo jawaabi doonaa.
+
+[124]
+EN: Feel free to get in touch about water and wastewater, project management or engineering.
+NO: Ta gjerne kontakt om vann og avløp, prosjektledelse eller ingeniørfaget.
+SO: Haddii aad rabto inaan ka wada hadalno biyaha iyo bullaacadaha, hoggaaminta mashaariicda ama xirfadda injineernimada, ila soo xiriir.
+
+[125]
+EN: Message
+NO: Melding
+SO: Fariinta
+
+[126]
+EN: Water and wastewater
+NO: Vann og avløp
+SO: Biyaha iyo bullaacadaha
+
+[127]
+EN: Your name
+NO: Navnet ditt
+SO: Magacaaga
+
+[128]
+EN: Your email
+NO: E-posten din
+SO: Iimaylkaaga
+
+[129]
+EN: Send message
+NO: Send melding
+SO: Dir fariinta
+
+[130]
+EN: Only used to reply to you.
+NO: Brukes bare til å svare deg.
+SO: Waxaa loo isticmaalaa oo keliya in lagugu soo jawaabo.
+
+[131]
+EN: Message sent!
+NO: Meldingen er sendt!
+SO: Fariinta waa la diray!
+
+[132]
+EN: Thank you for getting in touch. I will reply to you by email.
+NO: Takk for at du tok kontakt. Jeg svarer deg på e-post.
+SO: Waad ku mahadsan tahay la soo xiriirka. Iimayl ayaan kuugu soo jawaabi doonaa.
+
+[133]
+EN: Write another message
+NO: Skriv en ny melding
+SO: Qor fariin kale
+
+[134]
+EN: Follow me
+NO: Følg meg
+SO: Igala soco
+
+
+# ===== BUNNEN AV SIDEN OG «ASK AI» =====
+
+[135]
+EN: Ask AI
+NO: Spør AI
+SO: Weydii AI
+
+[136]
+EN: AI assistant
+NO: AI-assistent
+SO: Kaaliye AI
+
+[137]
+EN: Ask about Geiyre and his field
+NO: Spør om Geiyre og fagfeltet
+SO: Wax ka weydii Geiyre iyo shaqadiisa
+
+[138]
+EN: Answers are made by AI and can be wrong. Do not write personal information.
+NO: Svarene lages av AI og kan være feil. Ikke skriv personlige opplysninger.
+SO: Jawaabaha waxaa sameeya AI, waana khaldami karaan. Ha qorin xog shakhsiyeed.

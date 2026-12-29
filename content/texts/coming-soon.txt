@@ -1,0 +1,148 @@
+# TEKSTENE PÅ «COMING SOON»-SIDEN
+#
+# Slik retter du:
+#   1. Endre teksten etter EN:, NO: eller SO:
+#   2. Ikke endre tallet i [klammene]
+#   3. Trykk «Commit changes». Nettsiden er oppdatert etter omtrent ett minutt.
+#
+# EN = engelsk, NO = norsk, SO = somali. Linjer som begynner med # vises ikke.
+
+[1]
+EN: Welcome
+NO: Velkommen
+SO: Soo dhawoow
+
+[2]
+EN: Coming soon
+NO: Kommer snart
+SO: Dhowaan
+
+[3]
+EN: Left of 2026
+NO: Igjen av 2026
+SO: Inta ka hadhay 2026
+
+[4]
+EN: days
+NO: dager
+SO: maalmood
+
+[5]
+EN: hours
+NO: timer
+SO: saacadood
+
+[6]
+EN: minutes
+NO: minutter
+SO: daqiiqo
+
+[7]
+EN: seconds
+NO: sekunder
+SO: ilbiriqsi
+
+[8]
+EN: Be first in line
+NO: Vær først ute
+SO: Noqo qofka ugu horreeya
+
+[9]
+EN: Your email
+NO: E-posten din
+SO: Iimaylkaaga
+
+[10]
+EN: Yes, tell me when the website opens.
+NO: Ja, gi meg beskjed når nettsiden åpner.
+SO: Haa, ii soo sheeg marka boggu furmo.
+
+[11]
+EN: Subscribe
+NO: Meld meg på
+SO: Isku qor
+
+[12]
+EN: You are on the list!
+NO: Du står på listen!
+SO: Liiska ayaad ku jirtaa!
+
+[13]
+EN: I will email you when the website opens.
+NO: Jeg sender deg en e-post når nettsiden åpner.
+SO: Iimayl ayaan kuu soo diri doonaa marka boggu furmo.
+
+[14]
+EN: Your email is only used to tell you this. You can ask to be removed at any time.
+NO: E-posten brukes bare til å gi deg beskjed. Du kan be om å bli slettet når som helst.
+SO: Iimaylkaaga waxaa loo isticmaalaa oo keliya in lagugu soo sheego. Mar kasta waad codsan kartaa in la tirtiro.
+
+[15]
+EN: Happy New Year!
+NO: Godt nytt år!
+SO: Sannad wanaagsan!
+
+[16]
+EN: Send me a message
+NO: Send meg en melding
+SO: Fariin ii soo dir
+
+[17]
+EN: Your name
+NO: Navnet ditt
+SO: Magacaaga
+
+[18]
+EN: Message
+NO: Melding
+SO: Fariinta
+
+[19]
+EN: Send message
+NO: Send melding
+SO: Dir fariinta
+
+[20]
+EN: Message sent!
+NO: Meldingen er sendt!
+SO: Fariinta waa la diray!
+
+[21]
+EN: Thank you for getting in touch. I will reply to you by email.
+NO: Takk for at du tok kontakt. Jeg svarer deg på e-post.
+SO: Waad ku mahadsan tahay la soo xiriirka. Iimayl ayaan kuugu soo jawaabi doonaa.
+
+[22]
+EN: Write another message
+NO: Skriv en ny melding
+SO: Qor fariin kale
+
+[23]
+EN: Contact information
+NO: Kontaktinformasjon
+SO: Xogta xiriirka
+
+[24]
+EN: Name
+NO: Navn
+SO: Magaca
+
+[25]
+EN: Process and gas technology engineer
+NO: Ingeniør innen prosess- og gassteknologi
+SO: Injineer ku takhasusay teknoolojiyadda hab-socodka warshadaha iyo gaaska
+
+[26]
+EN: Address
+NO: Adresse
+SO: Cinwaanka
+
+[27]
+EN: Norway
+NO: Norge
+SO: Noorweey
+
+[28]
+EN: Email
+NO: E-post
+SO: Iimayl

@@ -26,7 +26,7 @@ website until launch. Email goes through Cloudflare Email Service.
 | `web/`      | **Frontend** | The website: pages, look, pictures and animations |
 | `web/soon/` | **Frontend** | The "coming soon" page                            |
 | `api/`      | **Backend**  | The contact form, and who sees what before launch |
-| `content/`  | Content      | News, as text files                               |
+| `content/`  | Content      | All texts and the news, as text files             |
 | `brand/`    | Content      | Logo                                              |
 | `docs/`     | Help         | Documentation                                     |
 | `tests/`    | Help         | Automatic tests                                   |

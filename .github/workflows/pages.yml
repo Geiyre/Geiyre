@@ -21,6 +21,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: |
+          node scripts/texts.mjs
           mkdir -p _site/assets
           cp -r web/soon _site/soon
           cp -r web/assets/fonts _site/assets/fonts

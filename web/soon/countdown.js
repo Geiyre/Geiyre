@@ -4,7 +4,7 @@
     box = document.getElementById('cd'),
     b = [...box.querySelectorAll('b')],
     rm = matchMedia('(prefers-reduced-motion:reduce)');
-  const HNY = { en: 'Happy New Year!', no: 'Godt nytt år!', so: 'Sannad wanaagsan!' };
+  const HNY = document.querySelector('.hn').dataset; // content/texts/coming-soon.txt
   let playing = false,
     done = false;
   const mem = k => {

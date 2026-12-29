@@ -3,6 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, statSync } from 'node:fs';
+import { fill, read } from '../scripts/texts.mjs';
 import worker from '../api/src/index.js';
 
 const WEB = new URL('../web', import.meta.url).pathname;
@@ -86,4 +87,24 @@ test('the contact form refuses other sites, empty fields and robots', async () =
   assert.equal((await send({ ...good, botcheck: 'on' }))[1].length, 0);
   assert.equal((await get('/api/contact')).status, 405);
   assert.equal((await get('/api/other', env({ SITE_MODE: 'open' }))).status, 404);
+});
+
+test('every text in content/texts has its place in the page, in three languages', () => {
+  for (const [name, page] of [
+    ['coming-soon', SOON],
+    ['website', FULL],
+  ]) {
+    const blocks = read(readFileSync(new URL(`../content/texts/${name}.txt`, import.meta.url), 'utf8')),
+      ids = new Set([...page.matchAll(/ data-t="(\d+)"/g)].map(m => m[1]));
+    assert.deepEqual(Object.keys(blocks).sort(), [...ids].sort());
+    for (const [id, b] of Object.entries(blocks)) assert.ok(b.en && b.no && b.so, `${name} [${id}]`);
+  }
+});
+test('a corrected text reaches the page, and a broken one does no harm', () => {
+  const page = '<p data-no="Hei" data-so="Haye" data-t="1">Hi</p>';
+  assert.equal(
+    fill(page, read('[1]\nEN: A "new" <one>\nSO : Cusub $&\nlaba')),
+    '<p data-no="Hei" data-so="Cusub $&amp; laba" data-t="1">A &quot;new&quot; &lt;one&gt;</p>',
+  );
+  assert.equal(fill(page, read('EN: no number\n[x]\n[1]\nSO:')), page);
 });

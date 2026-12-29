@@ -2,11 +2,9 @@
   // Typed welcome, rocks that move with scroll and pointer, and the sign-up. Each sign-up reaches the owner by email.
   const L = () => document.documentElement.lang,
     rm = matchMedia('(prefers-reduced-motion:reduce)');
-  const WD = {
-      en: ['Welcome', 'Velkommen', 'Soo dhawoow'],
-      no: ['Velkommen', 'Welcome', 'Soo dhawoow'],
-      so: ['Soo dhawoow', 'Welcome', 'Velkommen'],
-    },
+  // The words stand in content/texts/coming-soon.txt, and come here through the page
+  const { en, no, so } = document.querySelector('.vh').dataset,
+    WD = { en: [en, no, so], no: [no, en, so], so: [so, en, no] },
     wd = document.getElementById('wd'),
     ca = document.getElementById('ca'),
     t0 = performance.now();
