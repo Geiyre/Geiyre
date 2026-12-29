@@ -199,36 +199,77 @@ nav svg {
     transform 0.4s cubic-bezier(0.3, 1.2, 0.5, 1),
     width 0.4s cubic-bezier(0.3, 1.2, 0.5, 1);
 }
-/* Language box: short codes in an ordinary select, so that it works on every phone */
+/* Language box: the list opens right under it, as wide as the box */
 .lang {
-  flex: none;
   position: relative;
   z-index: 20;
+  flex: none;
+}
+.lang button {
+  display: block;
   width: 58px;
+  min-width: 0;
   height: 44px;
+  min-height: 0;
   margin: 0;
-  padding: 0 20px 0 9px;
-  appearance: none;
-  -webkit-appearance: none;
+  padding: 0 0 0 9px;
   border: 1.5px solid #0b1c44;
   border-radius: 12px;
-  background: #fff
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' fill='none' stroke='%230b1c44' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E")
-    no-repeat right 8px center;
+  background: #fff;
   color: #0b1c44;
   font:
     700 16px Archivo,
     Arial,
     sans-serif;
+  text-align: start;
   cursor: pointer;
 }
-.lang option {
-  background: #fff;
-  color: #0b1c44;
+/* The small arrow */
+.lang::after {
+  content: '';
+  position: absolute;
+  top: 17px;
+  inset-inline-end: 9px;
+  width: 6px;
+  height: 6px;
+  border: solid #0b1c44;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+  pointer-events: none;
 }
-.lang:focus-visible {
+.lang:has([aria-expanded='true'])::after {
+  top: 20px;
+  transform: rotate(225deg);
+}
+.lang [role='menu'] {
+  position: absolute;
+  top: calc(100% + 4px);
+  inset-inline-end: 0;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+  border: 1.5px solid #0b1c44;
+  border-radius: 12px;
+  background: #fff;
+}
+.lang [role='menu'][hidden] {
+  display: none;
+}
+.lang [role='menu'] button {
+  width: 100%;
+  border: 0;
+  border-radius: 0;
+}
+.lang [role='menu'] button:hover,
+.lang [role='menu'] [aria-checked='true'] {
+  background: #dce6fa;
+}
+.lang button:focus-visible {
   outline: 3px solid #ffc928;
   outline-offset: 2px;
+}
+.lang [role='menu'] button:focus-visible {
+  outline-offset: -3px;
 }
 #mb {
   display: flex;

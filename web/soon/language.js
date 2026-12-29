@@ -8,6 +8,7 @@
     els.forEach(e => (e.textContent = e.dataset[l]));
     document.documentElement.lang = l;
     box.value = l;
+    langbox(box);
   };
   box.onchange = () => {
     set(box.value);

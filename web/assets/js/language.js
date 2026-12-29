@@ -8,6 +8,7 @@
     els.forEach(e => (e.textContent = e.dataset[l]));
     document.documentElement.lang = l;
     box.value = l;
+    langbox(box);
   };
   box.onchange = () => {
     set(box.value);
@@ -53,7 +54,7 @@
     };
   mb.onclick = () => side(!nv.classList.contains('open'));
   links.forEach(a => a.addEventListener('click', () => side(false)));
-  box.addEventListener('focus', () => side(false));
+  box.parentElement.addEventListener('click', () => side(false));
   document.addEventListener('click', e => {
     if (!e.target.closest('header')) side(false);
   });
