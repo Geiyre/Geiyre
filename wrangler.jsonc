@@ -1,11 +1,29 @@
 {
-  // geiyre.com on Cloudflare: the page itself plus the contact form. A push to main updates the site.
+  // geiyre.com on Cloudflare: the website and the contact form. A push to main updates the site.
   "name": "geiyre",
-  "main": "worker/index.js",
+  "main": "api/src/index.js",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": ".", "binding": "ASSETS", "run_worker_first": ["/api/*"] },
   "routes": [{ "pattern": "geiyre.com/*", "zone_name": "geiyre.com" }],
   "workers_dev": false,
+  "preview_urls": false,
+  "observability": { "enabled": true },
+  // Builds the news from content/news/ before each deploy
+  "build": { "command": "node scripts/news.mjs" },
+  "assets": {
+    "directory": "./web",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      // Everything passes our code first, so the full website is guarded before launch,
+      "/*",
+      // except files that are the same for everyone. These do not count as requests.
+      "!/soon/*",
+      "!/assets/fonts/*",
+    ],
+  },
   "send_email": [{ "name": "EMAIL" }],
-  "observability": { "enabled": true }
+  // SITE_MODE: "soon" = visitors see the "coming soon" page, "open" = everyone sees the full website
+  "vars": {
+    "SITE_MODE": "soon",
+    "PREVIEW_HASH": "fa853a84479d5e0d94ef8365abe7f8690accc2f3e20ff52e7cfb32053ffb11f9",
+  },
 }

@@ -1,2 +1,6 @@
-node_modules/
-.wrangler/
+node_modules
+.wrangler
+.dev.vars
+.env
+*.log
+_site

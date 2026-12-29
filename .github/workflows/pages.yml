@@ -1,0 +1,32 @@
+# Keeps a copy of the "coming soon" page on GitHub Pages. Visitors get the site from Cloudflare; Pages only sends
+# www.geiyre.com on to geiyre.com, and is a reserve.
+name: Reserve copy on GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p _site/assets
+          cp -r web/soon _site/soon
+          cp -r web/assets/fonts _site/assets/fonts
+          cp web/soon/index.html _site/index.html
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: _site }
+      - id: deployment
+        uses: actions/deploy-pages@v4
