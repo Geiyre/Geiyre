@@ -21,9 +21,13 @@ website until launch. Email goes through Cloudflare Email Service.
 
 ## Folders
 
-```
-api/        Contact form and gate       web/        The website
-content/    News, as text files         web/soon/   The "coming soon" page
-brand/      Logo                        tests/      Automatic tests
-docs/       Documentation               scripts/    Helpers
-```
+| Folder      | Part         | What is in it                                     |
+| ----------- | ------------ | ------------------------------------------------- |
+| `web/`      | **Frontend** | The website: pages, look, pictures and animations |
+| `web/soon/` | **Frontend** | The "coming soon" page                            |
+| `api/`      | **Backend**  | The contact form, and who sees what before launch |
+| `content/`  | Content      | News, as text files                               |
+| `brand/`    | Content      | Logo                                              |
+| `docs/`     | Help         | Documentation                                     |
+| `tests/`    | Help         | Automatic tests                                   |
+| `scripts/`  | Help         | Helpers                                           |
