@@ -1,50 +1,25 @@
 {
+  // The language box. The texts stand in the page: English as it is, Norwegian in data-no, Somali in data-so.
   const els = [...document.querySelectorAll('[data-so]')],
-    bs = [...document.querySelectorAll('#lang button')];
+    box = document.getElementById('lang'),
+    KEY = 'geiyre-lang';
   els.forEach(e => (e.dataset.en = e.textContent));
   const set = l => {
     els.forEach(e => (e.textContent = e.dataset[l]));
     document.documentElement.lang = l;
-    bs.forEach(b => b.setAttribute('aria-pressed', b.lang === l));
+    box.value = l;
+  };
+  box.onchange = () => {
+    set(box.value);
     try {
-      localStorage.setItem('geiyre-lang', l);
+      localStorage.setItem(KEY, box.value);
     } catch (e) {}
   };
-  bs.forEach(b => (b.onclick = () => set(b.lang)));
-  let s;
+  let saved;
   try {
-    s = localStorage.getItem('geiyre-lang');
+    saved = localStorage.getItem(KEY);
   } catch (e) {}
-  if (s === 'so' || s === 'no') set(s);
-  const lb = document.getElementById('lgb'),
-    lm = document.getElementById('lang');
-  const openMenu = o => {
-    lm.hidden = !o;
-    lb.setAttribute('aria-expanded', o);
-  };
-  const mark = () => {
-    const b = bs.find(b => b.lang === document.documentElement.lang);
-    lb.replaceChildren(b.querySelector('svg').cloneNode(true), b.textContent);
-    lb.setAttribute('aria-label', 'Language: ' + b.textContent);
-  };
-  lb.onclick = () => openMenu(lm.hidden);
-  bs.forEach(b =>
-    b.addEventListener('click', () => {
-      mark();
-      openMenu(false);
-      lb.focus();
-    }),
-  );
-  document.addEventListener('click', e => {
-    if (!e.target.closest('.lg')) openMenu(false);
-  });
-  document.addEventListener('keydown', e => {
-    if (e.key === 'Escape' && !lm.hidden) {
-      openMenu(false);
-      lb.focus();
-    }
-  });
-  mark();
+  set(saved === 'no' || saved === 'so' ? saved : 'en');
 
   const links = [...document.querySelectorAll('nav a')],
     views = [...document.querySelectorAll('.view')];
@@ -74,14 +49,11 @@
     side = o => {
       nv.classList.toggle('open', o);
       mb.setAttribute('aria-expanded', o);
-      if (o) {
-        openMenu(false);
-        slide();
-      }
+      if (o) slide();
     };
   mb.onclick = () => side(!nv.classList.contains('open'));
   links.forEach(a => a.addEventListener('click', () => side(false)));
-  lb.addEventListener('click', () => side(false));
+  box.addEventListener('focus', () => side(false));
   document.addEventListener('click', e => {
     if (!e.target.closest('header')) side(false);
   });
