@@ -91,7 +91,7 @@ SO: Dhuumaha iyo waalfadaha
 [16]
 EN: Pumps
 NO: Pumper
-SO: Bambooyinka
+SO: Daynamooyinka
 
 [17]
 EN: Measurement and control
