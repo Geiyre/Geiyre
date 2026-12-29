@@ -3,7 +3,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, statSync } from 'node:fs';
-import { fill, read } from '../scripts/texts.mjs';
+import { blocksOf, fill, read } from '../scripts/texts.mjs';
 import worker from '../api/src/index.js';
 
 const WEB = new URL('../web', import.meta.url).pathname;
@@ -91,13 +91,16 @@ test('the contact form refuses other sites, empty fields and robots', async () =
 
 test('every text in content/texts has its place in the page, in three languages', () => {
   for (const [name, page] of [
-    ['coming-soon', SOON],
-    ['website', FULL],
+    ['coming-soon.txt', SOON],
+    ['website.txt', FULL],
   ]) {
-    const blocks = read(readFileSync(new URL(`../content/texts/${name}.txt`, import.meta.url), 'utf8')),
-      ids = new Set([...page.matchAll(/ data-t="(\d+)"/g)].map(m => m[1]));
-    assert.deepEqual(Object.keys(blocks).sort(), [...ids].sort());
-    for (const [id, b] of Object.entries(blocks)) assert.ok(b.en && b.no && b.so, `${name} [${id}]`);
+    const blocks = blocksOf(name),
+      ids = new Set([...page.matchAll(/ data-t="([\w-]+)"/g)].map(m => m[1]));
+    for (const id of ids) assert.ok(blocks[id], `${name}: the page asks for [${id}]`);
+    for (const [id, b] of Object.entries(blocks)) {
+      assert.ok(b.en && b.no && b.so, `${name} [${id}]`);
+      if (!id.startsWith('soon-')) assert.ok(ids.has(id), `${name}: [${id}] is not used`);
+    }
   }
 });
 test('a corrected text reaches the page, and a broken one does no harm', () => {

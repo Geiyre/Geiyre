@@ -5,8 +5,9 @@
 #   2. Ikke endre tallet i [klammene]
 #   3. Trykk «Commit changes». Nettsiden er oppdatert etter omtrent ett minutt.
 #
+# Tekster som også står på «Coming soon»-siden, som kontaktskjemaet, retter du i coming-soon.txt.
+#
 # EN = engelsk, NO = norsk, SO = somali. Linjer som begynner med # vises ikke.
-
 
 # ===== MENYEN =====
 
@@ -34,7 +35,6 @@ SO: Warar
 EN: Contact
 NO: Kontakt
 SO: Xiriir
-
 
 # ===== HJEM =====
 
@@ -323,7 +323,6 @@ EN: All news
 NO: Alle nyheter
 SO: Dhammaan wararka
 
-
 # ===== OM =====
 
 [63]
@@ -516,7 +515,6 @@ EN: Excel and SharePoint
 NO: Excel og SharePoint
 SO: Excel iyo SharePoint
 
-
 # ===== PROSJEKTER =====
 
 [101]
@@ -629,7 +627,6 @@ EN: Quantities and documentation are checked before the last payment.
 NO: Mengder og dokumentasjon kontrolleres før siste betaling.
 SO: Cabbirrada iyo dukumentiyada ayaa la hubiyaa ka hor lacag-bixinta ugu dambaysa.
 
-
 # ===== KONTAKT =====
 
 [123]
@@ -642,56 +639,20 @@ EN: Feel free to get in touch about water and wastewater, project management or 
 NO: Ta gjerne kontakt om vann og avløp, prosjektledelse eller ingeniørfaget.
 SO: Haddii aad rabto inaan ka wada hadalno biyaha iyo bullaacadaha, hoggaaminta mashaariicda ama xirfadda injineernimada, ila soo xiriir.
 
-[125]
-EN: Message
-NO: Melding
-SO: Fariinta
-
 [126]
 EN: Water and wastewater
 NO: Vann og avløp
 SO: Biyaha iyo bullaacadaha
-
-[127]
-EN: Your name
-NO: Navnet ditt
-SO: Magacaaga
-
-[128]
-EN: Your email
-NO: E-posten din
-SO: Iimaylkaaga
-
-[129]
-EN: Send message
-NO: Send melding
-SO: Dir fariinta
 
 [130]
 EN: Only used to reply to you.
 NO: Brukes bare til å svare deg.
 SO: Waxaa loo isticmaalaa oo keliya in lagugu soo jawaabo.
 
-[131]
-EN: Message sent!
-NO: Meldingen er sendt!
-SO: Fariinta waa la diray!
-
-[132]
-EN: Thank you for getting in touch. I will reply to you by email.
-NO: Takk for at du tok kontakt. Jeg svarer deg på e-post.
-SO: Waad ku mahadsan tahay la soo xiriirka. Iimayl ayaan kuugu soo jawaabi doonaa.
-
-[133]
-EN: Write another message
-NO: Skriv en ny melding
-SO: Qor fariin kale
-
 [134]
 EN: Follow me
 NO: Følg meg
 SO: Igala soco
-
 
 # ===== BUNNEN AV SIDEN OG «ASK AI» =====
 

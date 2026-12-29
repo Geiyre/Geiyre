@@ -24,6 +24,8 @@ Visitor -> Cloudflare -> api/src/index.js -> middleware/gate.js -> web/soon/    
 deploy, where `data-t` has the number of the block. Do not change the texts in the HTML: they are replaced. Short messages after
 a form is sent, and the answers of the assistant, stand in the scripts.
 
+**Shared:** the website uses `secure.js`, `contact.js` and `langbox.js` from `web/soon/`, so there is one of each.
+
 **News:** `scripts/news.mjs` makes `web/assets/data/news.json` at every deploy. Do not change that file by hand.
 
 **Not in use yet:** the assistant (`web/assets/js/assistant.js`) asks `/api/chat`, which is not made. Its ready questions work.

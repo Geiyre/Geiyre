@@ -31,7 +31,7 @@ const escape = t => t.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>':
 // Spaces around a text belong to the page, and stay
 const swap = (now, text) => now.match(/^\s*/)[0] + escape(text) + now.match(/\s*$/)[0];
 export const fill = (page, blocks) =>
-  page.replace(/<(\w+)([^<>]*) data-t="(\d+)"([^<>]*)>([^<]*)/g, (all, tag, a, id, b, en) => {
+  page.replace(/<(\w+)([^<>]*) data-t="([\w-]+)"([^<>]*)>([^<]*)/g, (all, tag, a, id, b, en) => {
     const t = blocks[id];
     if (!t) return all;
     for (const l of ['no', 'so'])
@@ -41,8 +41,16 @@ export const fill = (page, blocks) =>
     return `<${tag}${a} data-t="${id}"${b}>${en}`;
   });
 
+const texts = name => read(readFileSync(at('content/texts/' + name), 'utf8'));
+/** All texts of a page. The website also uses some from the "coming soon" page: there data-t is "soon-" and the number. */
+export const blocksOf = name => ({
+  ...(name === 'website.txt' &&
+    Object.fromEntries(Object.entries(texts('coming-soon.txt')).map(([id, b]) => ['soon-' + id, b]))),
+  ...texts(name),
+});
+
 for (const [from, to] of Object.entries(FILES)) {
   const page = readFileSync(at('web/' + to), 'utf8'),
-    done = fill(page, read(readFileSync(at('content/texts/' + from), 'utf8')));
+    done = fill(page, blocksOf(from));
   if (done !== page) writeFileSync(at('web/' + to), done);
 }
